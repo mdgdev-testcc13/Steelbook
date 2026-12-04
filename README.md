@@ -1,4 +1,4 @@
-# Steelbook — veille & collection
+﻿# Steelbook — veille & collection
 
 Web app sobre pour suivre les sorties de steelbooks et gérer sa collection.
 
@@ -38,7 +38,7 @@ onglet **Actions** → *Mise à jour des sorties* → **Run workflow**.
 3. **Settings → Actions → General → Workflow permissions** : cocher *Read and write permissions*
    (nécessaire pour que le workflow puisse commit les nouvelles sorties).
 
-L'app est ensuite disponible sur `https://<utilisateur>.github.io/Steelbook/` et se met à jour toute seule.
+L'app est en ligne sur https://steelbook.focusmg.fr/ (domaine personnalisé, fichier `CNAME`) et se met à jour toute seule.
 
 ## Comptes et synchronisation (Supabase, offre gratuite)
 
@@ -51,8 +51,8 @@ Configuration (une seule fois) :
 1. **SQL Editor** → coller le contenu de [`supabase/schema.sql`](supabase/schema.sql) → **Run**.
    Cela crée la table `steelbook_collections`, protégée par RLS (chacun ne voit que ses données).
 2. **Authentication → URL Configuration** :
-   - *Site URL* : `https://mdgdev-testcc13.github.io/Steelbook/`
-   - *Redirect URLs* : ajouter `https://mdgdev-testcc13.github.io/Steelbook/` et `http://localhost:8080/`
+   - *Site URL* : `https://steelbook.focusmg.fr/`
+   - *Redirect URLs* : ajouter `https://steelbook.focusmg.fr/` et `http://localhost:8080/`
    (nécessaire pour les liens de confirmation d'e-mail et de mot de passe oublié).
 
 L'URL du projet et la clé publique sont dans [`js/config.js`](js/config.js).
