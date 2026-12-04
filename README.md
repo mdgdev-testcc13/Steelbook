@@ -51,7 +51,7 @@ Configuration (une seule fois) :
 1. **SQL Editor** → coller le contenu de [`supabase/schema.sql`](supabase/schema.sql) → **Run**.
    Cela crée la table `steelbook_collections`, protégée par RLS (chacun ne voit que ses données).
 2. **Authentication → URL Configuration** :
-   - *Site URL* : `https://steelbook.focusmg.fr/`
+   - *Site URL* : inchangée (le projet Supabase est partagé avec un autre site)
    - *Redirect URLs* : ajouter `https://steelbook.focusmg.fr/` et `http://localhost:8080/`
    (nécessaire pour les liens de confirmation d'e-mail et de mot de passe oublié).
 
