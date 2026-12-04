@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Steelbook — Veille & Collection</title>
+  <meta name="description" content="Veille des sorties steelbook (steelbookpro.fr, steelbook.com) et gestion de collection.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='6' y='3' width='20' height='26' rx='3' fill='%23596b7a'/><rect x='9' y='6' width='14' height='20' rx='1.5' fill='%23c9d2da'/></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="3" width="20" height="26" rx="3"/><rect class="in" x="9" y="6" width="14" height="20" rx="1.5"/></svg>
+        <span>Steelbook<em>veille & collection</em></span>
+      </div>
+      <nav class="tabs" role="tablist">
+        <button role="tab" data-view="releases" aria-selected="true">Sorties</button>
+        <button role="tab" data-view="collection">Collection <span class="count" id="count-collection">0</span></button>
+        <button role="tab" data-view="wishlist">Wishlist <span class="count" id="count-wishlist">0</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- SORTIES -->
+    <section id="view-releases" class="view">
+      <div class="view-head">
+        <div>
+          <h1>Sorties steelbook</h1>
+          <p class="muted" id="updated">Chargement…</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="q" placeholder="Rechercher un titre, un éditeur…" autocomplete="off">
+        <select id="f-period" aria-label="Période">
+          <option value="upcoming">À venir</option>
+          <option value="recent">Annonces récentes</option>
+          <option value="all">Tout le catalogue</option>
+        </select>
+        <select id="f-source" aria-label="Source">
+          <option value="">Toutes les sources</option>
+          <option value="steelbookpro.fr">steelbookpro.fr</option>
+          <option value="steelbook.com">steelbook.com</option>
+        </select>
+        <select id="f-kind" aria-label="Type">
+          <option value="">Films & jeux</option>
+          <option value="Film / Série">Films / Séries</option>
+          <option value="Jeu vidéo">Jeux vidéo</option>
+        </select>
+        <select id="f-format" aria-label="Format">
+          <option value="">Tous formats</option>
+          <option value="4K UHD">4K UHD</option>
+          <option value="Blu-ray">Blu-ray</option>
+        </select>
+        <select id="f-country" aria-label="Pays"><option value="">Tous pays</option></select>
+      </div>
+
+      <p class="result-count muted" id="result-count"></p>
+      <div class="grid" id="grid-releases"></div>
+      <div class="more"><button class="btn ghost" id="more-releases" hidden>Afficher plus</button></div>
+    </section>
+
+    <!-- COLLECTION -->
+    <section id="view-collection" class="view" hidden>
+      <div class="view-head">
+        <div>
+          <h1>Ma collection</h1>
+          <div class="stats" id="stats"></div>
+        </div>
+        <div class="actions">
+          <button class="btn" data-add="collection">+ Ajouter un steelbook</button>
+          <div class="menu">
+            <button class="btn ghost" aria-haspopup="true" id="menu-btn">Sauvegarde</button>
+            <div class="menu-pop" id="menu-pop" hidden>
+              <button id="export">Exporter (JSON)</button>
+              <button id="export-csv">Exporter (CSV)</button>
+              <label class="as-btn">Importer (JSON)<input type="file" id="import" accept="application/json" hidden></label>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="toolbar">
+        <input type="search" id="q-collection" placeholder="Rechercher dans ma collection…" autocomplete="off">
+        <select id="sort-collection" aria-label="Tri">
+          <option value="added">Ajout récent</option>
+          <option value="title">Titre A→Z</option>
+          <option value="release">Date de sortie</option>
+          <option value="price">Prix payé</option>
+        </select>
+      </div>
+      <div class="grid" id="grid-collection"></div>
+    </section>
+
+    <!-- WISHLIST -->
+    <section id="view-wishlist" class="view" hidden>
+      <div class="view-head">
+        <div>
+          <h1>Wishlist</h1>
+          <p class="muted">Les steelbooks à surveiller ou à précommander.</p>
+        </div>
+        <div class="actions"><button class="btn" data-add="wishlist">+ Ajouter</button></div>
+      </div>
+      <div class="grid" id="grid-wishlist"></div>
+    </section>
+  </main>
+
+  <footer class="wrap foot muted">
+    Données issues de <a href="https://steelbookpro.fr" target="_blank" rel="noopener">steelbookpro.fr</a> et
+    <a href="https://steelbook.com" target="_blank" rel="noopener">steelbook.com</a>, mises à jour automatiquement.
+    Votre collection est enregistrée dans ce navigateur — pensez à l'exporter.
+  </footer>
+
+  <!-- Formulaire ajout / édition -->
+  <dialog id="dlg">
+    <form method="dialog" id="item-form">
+      <h2 id="dlg-title">Ajouter un steelbook</h2>
+      <div class="form-grid">
+        <label class="span2">Titre *<input name="title" required></label>
+        <label>Format
+          <select name="format">
+            <option>4K UHD</option><option>Blu-ray</option><option>4K UHD + Blu-ray</option><option>Blu-ray 3D</option><option>DVD</option><option>Jeu vidéo</option><option>Autre</option>
+          </select>
+        </label>
+        <label>Éditeur<input name="publisher"></label>
+        <label>Pays / édition<input name="country" placeholder="France, UK, Zavvi…"></label>
+        <label>Date de sortie<input name="releaseDate" type="date"></label>
+        <label data-only="collection">Prix payé (€)<input name="pricePaid" type="number" step="0.01" min="0"></label>
+        <label data-only="collection">Date d'achat<input name="purchaseDate" type="date"></label>
+        <label data-only="collection">État
+          <select name="condition">
+            <option value="">—</option><option>Neuf sous blister</option><option>Neuf ouvert</option><option>Très bon état</option><option>Bon état</option><option>Abîmé</option>
+          </select>
+        </label>
+        <label data-only="wishlist">Prix visé (€)<input name="targetPrice" type="number" step="0.01" min="0"></label>
+        <label class="span2">Image (URL)<input name="image" type="url" placeholder="https://…"></label>
+        <label class="span2">Lien<input name="url" type="url" placeholder="https://…"></label>
+        <label class="span2">Notes<textarea name="notes" rows="3" placeholder="Numéro, finition, exclusivité…"></textarea></label>
+      </div>
+      <div class="dlg-actions">
+        <button type="button" class="btn danger ghost" id="dlg-delete" hidden>Supprimer</button>
+        <span class="spacer"></span>
+        <button type="button" class="btn ghost" id="dlg-cancel">Annuler</button>
+        <button type="submit" class="btn" value="save">Enregistrer</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js" type="module"></script>
+</body>
+</html>
