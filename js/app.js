@@ -47,6 +47,15 @@ const sortKey = (r, none) => !r.releaseDate ? none
   : r.datePrecision === 'year' ? r.releaseDate.slice(0, 4) + '-12-99'
   : r.datePrecision === 'month' ? r.releaseDate.slice(0, 7) + '-99'
   : r.releaseDate;
+// Dernière activité connue : nouvel article, mention [MAJ] modifiée, ou fiche modifiée sur steelbook.com
+const newsKey = r => r.bumpedAt || r.modified || r.published || '';
+const fmtAgo = iso => {
+  const h = Math.round((Date.now() - Date.parse(iso)) / 36e5);
+  if (h < 1) return "à l'instant";
+  if (h < 24) return `il y a ${h} h`;
+  const d = Math.round(h / 24);
+  return d === 1 ? 'hier' : d < 30 ? `il y a ${d} jours` : fmtDay.format(new Date(iso));
+};
 const isNew = r => r.published && (Date.now() - Date.parse(r.published)) < 7 * DAY;
 const euro = n => n == null || n === '' ? '' : new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR' }).format(n);
 
@@ -95,7 +104,7 @@ function releaseCard(r) {
       <h3 class="title"><a href="${esc(r.url)}" target="_blank" rel="noopener" title="${esc(r.fullTitle || r.title)}">${esc(r.title)}</a></h3>
       <div class="meta">${meta.map(m => `<span>${esc(m)}</span>`).join('')}</div>
       ${r.lastUpdate ? `<div class="update">MAJ : ${esc(r.lastUpdate)}</div>` : ''}
-      <div class="src">${esc(r.source)}</div>
+      <div class="src">${esc(r.source)}${$('#f-period').value === 'news' && newsKey(r) ? ' · actu ' + esc(fmtAgo(newsKey(r))) : ''}</div>
       <div class="card-actions">
         <button data-act="collection" class="${owned ? 'on' : ''}">${owned ? '✓ Collection' : '+ Collection'}</button>
         <button data-act="wishlist" class="${wished ? 'on' : ''}">${wished ? '♥ Wishlist' : '♡ Wishlist'}</button>
@@ -140,6 +149,8 @@ function filteredReleases() {
     const recentCut = Date.now() - 90 * DAY;
     list = list.filter(r => r.releaseDate ? !isPast(r) : r.published && Date.parse(r.published) > recentCut);
     list.sort((a, b) => sortKey(a, '9999').localeCompare(sortKey(b, '9999')) || (b.published || '').localeCompare(a.published || ''));
+  } else if (period === 'news') {
+    list.sort((a, b) => newsKey(b).localeCompare(newsKey(a)));
   } else if (period === 'recent') {
     list.sort((a, b) => (b.published || '').localeCompare(a.published || ''));
   } else {

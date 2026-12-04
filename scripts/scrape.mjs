@@ -275,6 +275,7 @@ async function enrichCom(list, max) {
 
 // ---------- fusion ----------
 async function main() {
+  const RUN_AT = Date.now();
   let existing = { releases: [] };
   try { existing = JSON.parse(await readFile(OUT, 'utf8')); } catch { /* premier lancement */ }
   const map = new Map(existing.releases.map(r => [r.id, r]));
@@ -284,13 +285,20 @@ async function main() {
   const errors = [];
   for (const [i, res] of results.entries()) {
     if (res.status === 'rejected') { errors.push(`${['steelbookpro.fr', 'steelbook.com'][i]}: ${res.reason?.message}`); continue; }
-    for (const r of res.value) {
+    for (const [idx, r] of res.value.entries()) {
       const old = map.get(r.id);
-      // garde l'image trouvée précédemment si la nouvelle est vide
       // garde les infos trouvées précédemment (enrichissement) si la nouvelle valeur est vide
       const merged = { ...old };
       for (const [k, v] of Object.entries(r)) if (v != null || merged[k] == null) merged[k] = v;
-      merged.firstSeen = old?.firstSeen || new Date().toISOString();
+      merged.firstSeen = old?.firstSeen || new Date(RUN_AT).toISOString();
+      // « Dernières actus » : un article steelbookpro remonte quand il est nouveau ou que sa mention
+      // [MAJ : …] change. On décale d'une seconde par position pour garder l'ordre du flux.
+      if (r.source === 'steelbookpro.fr') {
+        const changed = !old || !old.bumpedAt || (r.lastUpdate && r.lastUpdate !== old.lastUpdate);
+        if (changed) merged.bumpedAt = new Date(RUN_AT - idx * 1000).toISOString();
+      } else {
+        merged.bumpedAt = r.modified || r.published || merged.bumpedAt || null;
+      }
       map.set(r.id, merged);
     }
   }
