@@ -130,6 +130,22 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); box-sha
 .menu-pop button, .menu-pop .as-btn { font: inherit; text-align: left; background: none; border: 0; color: var(--text); padding: 8px 10px; border-radius: 7px; cursor: pointer; }
 .menu-pop button:hover, .menu-pop .as-btn:hover { background: var(--surface-2); }
 
+/* Compte */
+.top-inner .tabs { margin-left: auto; }
+.btn.small { min-height: 34px; padding: 6px 12px; font-size: 14px; max-width: 220px; overflow: hidden; text-overflow: ellipsis; }
+.account .menu-pop { min-width: 230px; }
+.menu-info { padding: 8px 10px 10px; border-bottom: 1px solid var(--line); margin-bottom: 4px; display: flex; flex-direction: column; gap: 2px; font-size: 13.5px; word-break: break-all; }
+.sync { font-size: 12px; color: var(--muted); }
+.sync.ok { color: var(--good); }
+.sync.err { color: var(--danger); }
+.btn.signed::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--good); margin-right: 7px; vertical-align: 1px; }
+.small-text { font-size: 13.5px; margin: -8px 0 14px; }
+.form-grid.one { grid-template-columns: 1fr; }
+.form-msg { font-size: 13.5px; margin: 12px 0 0; min-height: 1em; }
+.form-msg.err { color: var(--danger); }
+.form-msg.ok { color: var(--good); }
+.link { background: none; border: 0; padding: 0; font: inherit; font-size: 13.5px; color: var(--accent); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+
 /* Dialogue */
 dialog { border: 1px solid var(--line); border-radius: 16px; padding: 0; background: var(--surface); color: var(--text); width: min(560px, calc(100vw - 32px)); box-shadow: 0 30px 80px rgba(0,0,0,.25); }
 dialog::backdrop { background: rgba(15, 18, 21, .45); backdrop-filter: blur(2px); }

@@ -40,6 +40,23 @@ onglet **Actions** → *Mise à jour des sorties* → **Run workflow**.
 
 L'app est ensuite disponible sur `https://<utilisateur>.github.io/Steelbook/` et se met à jour toute seule.
 
+## Comptes et synchronisation (Supabase, offre gratuite)
+
+Sans compte, la collection reste dans le navigateur. Avec un compte (e-mail + mot de passe), elle est
+enregistrée dans Supabase et synchronisée entre appareils ; à la première connexion, ce qui était déjà
+dans le navigateur est ajouté au compte.
+
+Configuration (une seule fois) :
+
+1. **SQL Editor** → coller le contenu de [`supabase/schema.sql`](supabase/schema.sql) → **Run**.
+   Cela crée la table `steelbook_collections`, protégée par RLS (chacun ne voit que ses données).
+2. **Authentication → URL Configuration** :
+   - *Site URL* : `https://mdgdev-testcc13.github.io/Steelbook/`
+   - *Redirect URLs* : ajouter `https://mdgdev-testcc13.github.io/Steelbook/` et `http://localhost:8080/`
+   (nécessaire pour les liens de confirmation d'e-mail et de mot de passe oublié).
+
+L'URL du projet et la clé publique sont dans [`js/config.js`](js/config.js).
+
 ## En local
 
 ```bash

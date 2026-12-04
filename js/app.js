@@ -1,4 +1,6 @@
-// Steelbook — veille & collection. JavaScript sans dépendance.
+// Steelbook — veille & collection. JavaScript sans dépendance (Supabase chargé à la demande).
+import * as cloud from './cloud.js';
+
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -14,7 +16,8 @@ const store = (() => {
   s.collection ??= []; s.wishlist ??= [];
   return s;
 })();
-const save = () => { localStorage.setItem(KEY, JSON.stringify(store)); updateCounts(); };
+const saveLocal = () => { localStorage.setItem(KEY, JSON.stringify(store)); updateCounts(); };
+const save = () => { saveLocal(); cloud.schedulePush(store); };
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 
 // ---------- état ----------
@@ -298,6 +301,129 @@ $('#import').addEventListener('change', async e => {
   e.target.value = '';
 });
 
+// ---------- compte & synchronisation ----------
+const SYNCED = 'steelbook.syncedUser';
+const authDlg = $('#auth-dlg'), authForm = $('#auth-form');
+let authMode = 'signin'; // signin | signup | forgot | newpass
+
+function setAuthMode(mode) {
+  authMode = mode;
+  const t = {
+    signin: ['Se connecter', 'Connectez-vous pour retrouver votre collection sur tous vos appareils.', 'Se connecter', 'Créer un compte'],
+    signup: ['Créer un compte', 'Gratuit. Votre collection actuelle sera ajoutée à votre compte.', 'Créer mon compte', "J'ai déjà un compte"],
+    forgot: ['Mot de passe oublié', 'Recevez un lien par e-mail pour choisir un nouveau mot de passe.', 'Envoyer le lien', 'Retour à la connexion'],
+    newpass: ['Nouveau mot de passe', 'Choisissez votre nouveau mot de passe.', 'Enregistrer', ''],
+  }[mode];
+  [$('#auth-title').textContent, $('#auth-intro').textContent, $('#auth-submit').textContent, $('#auth-switch').textContent] = t;
+  $('#auth-switch').hidden = mode === 'newpass';
+  $('#auth-forgot').hidden = mode !== 'signin';
+  $('[data-auth="email"]').hidden = mode === 'newpass';
+  authForm.elements.email.required = mode !== 'newpass';
+  $('[data-auth="password"]').hidden = mode === 'forgot';
+  authForm.elements.password.required = mode !== 'forgot';
+  authForm.elements.password.autocomplete = mode === 'signin' ? 'current-password' : 'new-password';
+  authMsg('');
+}
+const authMsg = (text, kind = 'err') => { const m = $('#auth-msg'); m.textContent = text; m.className = 'form-msg ' + kind; };
+function openAuth(mode = 'signin') { authForm.reset(); setAuthMode(mode); authDlg.showModal(); }
+
+const ERRORS = {
+  'Invalid login credentials': 'E-mail ou mot de passe incorrect.',
+  'Email not confirmed': "Adresse e-mail pas encore confirmée : cliquez sur le lien reçu par e-mail.",
+  'User already registered': 'Un compte existe déjà avec cet e-mail.',
+};
+const frError = e => ERRORS[e?.message] || (/password/i.test(e?.message) && /6/.test(e?.message) ? 'Le mot de passe doit faire au moins 6 caractères.' : e?.message || 'Erreur inconnue.');
+
+$('#account-btn').addEventListener('click', e => {
+  e.stopPropagation();
+  if (!cloud.enabled()) return toast('Connexion indisponible (hors ligne ?)');
+  if (cloud.currentUser()) $('#account-pop').hidden = !$('#account-pop').hidden;
+  else openAuth('signin');
+});
+document.addEventListener('click', e => { if (!e.target.closest('.account')) $('#account-pop').hidden = true; });
+$('#auth-switch').addEventListener('click', () => setAuthMode(authMode === 'signin' ? 'signup' : 'signin'));
+$('#auth-forgot').addEventListener('click', () => setAuthMode('forgot'));
+$('#auth-cancel').addEventListener('click', () => authDlg.close());
+authForm.addEventListener('submit', async e => {
+  e.preventDefault();
+  const email = authForm.elements.email.value.trim(), password = authForm.elements.password.value;
+  const btn = $('#auth-submit'); btn.disabled = true; authMsg('');
+  try {
+    if (authMode === 'signin') { await cloud.signIn(email, password); authDlg.close(); }
+    else if (authMode === 'signup') {
+      const { needsConfirmation } = await cloud.signUp(email, password);
+      if (needsConfirmation) authMsg('Compte créé ! Cliquez sur le lien envoyé à ' + email + ' pour l\'activer, puis connectez-vous.', 'ok');
+      else authDlg.close();
+    } else if (authMode === 'forgot') {
+      await cloud.resetPassword(email);
+      authMsg('Si un compte existe, un lien vient d\'être envoyé à ' + email + '.', 'ok');
+    } else if (authMode === 'newpass') {
+      await cloud.updatePassword(password); authDlg.close(); toast('Mot de passe modifié');
+    }
+  } catch (err) { authMsg(frError(err)); }
+  btn.disabled = false;
+});
+$('#logout').addEventListener('click', async () => {
+  $('#account-pop').hidden = true;
+  await cloud.signOut();
+});
+
+function setSync(state, detail) {
+  const el = $('#sync-status');
+  el.className = 'sync ' + ({ synced: 'ok', error: 'err' }[state] || '');
+  el.textContent = { syncing: 'Synchronisation…', synced: '✓ Collection synchronisée', error: 'Erreur de synchronisation', offline: 'Hors ligne' }[state] || '';
+  if (state === 'error') { console.error('Synchro :', detail); if (/relation|does not exist|schema cache/i.test(detail || '')) el.textContent = 'Table absente : exécuter supabase/schema.sql'; }
+}
+cloud.on('status', setSync);
+cloud.on('recovery', () => openAuth('newpass'));
+
+const mergeById = (a, b) => { const ids = new Set(a.map(x => x.uid)); return [...a, ...b.filter(x => !ids.has(x.uid))]; };
+
+cloud.on('auth', async (user, event) => {
+  const btn = $('#account-btn');
+  if (!user) {
+    btn.textContent = 'Se connecter'; btn.classList.remove('signed');
+    if (event === 'SIGNED_OUT' && localStorage.getItem(SYNCED)) {
+      // on vide la copie locale : elle appartient au compte qui vient de se déconnecter
+      store.collection = []; store.wishlist = []; localStorage.removeItem(SYNCED);
+      saveLocal(); refresh(); toast('Déconnecté');
+    }
+    return;
+  }
+  btn.textContent = user.email; btn.classList.add('signed');
+  $('#account-email').textContent = user.email;
+  try {
+    const remote = await cloud.pull();
+    const firstTimeHere = localStorage.getItem(SYNCED) !== user.id;
+    if (!remote) {
+      await cloud.pushNow(store);                         // premier appareil : on envoie la collection locale
+    } else if (firstTimeHere) {
+      const before = remote.collection.length + remote.wishlist.length;
+      store.collection = mergeById(remote.collection || [], store.collection);
+      store.wishlist = mergeById(remote.wishlist || [], store.wishlist);
+      if (store.collection.length + store.wishlist.length > before) await cloud.pushNow(store);
+    } else {
+      store.collection = remote.collection || []; store.wishlist = remote.wishlist || [];
+    }
+    localStorage.setItem(SYNCED, user.id);
+    saveLocal(); refresh();
+    if (event === 'SIGNED_IN') toast('Connecté · collection synchronisée');
+  } catch { toast('Synchronisation impossible pour le moment'); }
+});
+
+// Quand on revient sur l'onglet, on récupère les changements faits sur un autre appareil.
+document.addEventListener('visibilitychange', async () => {
+  if (document.visibilityState === 'hidden') return cloud.flush();
+  if (!cloud.currentUser() || cloud.hasPending()) return;
+  try {
+    const remote = await cloud.pull();
+    if (remote && !cloud.hasPending()) {
+      store.collection = remote.collection || []; store.wishlist = remote.wishlist || [];
+      saveLocal(); if (!dlg.open) refresh();
+    }
+  } catch { /* hors ligne */ }
+});
+
 // ---------- chargement ----------
 async function load() {
   try {
@@ -318,4 +444,5 @@ async function load() {
   updateCounts();
   show(['collection', 'wishlist'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'releases');
 }
+cloud.init();
 load();

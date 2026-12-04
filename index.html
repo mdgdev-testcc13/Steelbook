@@ -20,6 +20,13 @@
         <button role="tab" data-view="collection">Collection <span class="count" id="count-collection">0</span></button>
         <button role="tab" data-view="wishlist">Wishlist <span class="count" id="count-wishlist">0</span></button>
       </nav>
+      <div class="account menu">
+        <button class="btn ghost small" id="account-btn">Se connecter</button>
+        <div class="menu-pop" id="account-pop" hidden>
+          <div class="menu-info"><span id="account-email"></span><span class="sync" id="sync-status"></span></div>
+          <button id="logout">Se déconnecter</button>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -110,7 +117,7 @@
   <footer class="wrap foot muted">
     Données issues de <a href="https://steelbookpro.fr" target="_blank" rel="noopener">steelbookpro.fr</a> et
     <a href="https://steelbook.com" target="_blank" rel="noopener">steelbook.com</a>, mises à jour automatiquement.
-    Votre collection est enregistrée dans ce navigateur — pensez à l'exporter.
+    Sans compte, votre collection reste dans ce navigateur ; connectez-vous pour la synchroniser.
   </footer>
 
   <!-- Formulaire ajout / édition -->
@@ -144,6 +151,26 @@
         <span class="spacer"></span>
         <button type="button" class="btn ghost" id="dlg-cancel">Annuler</button>
         <button type="submit" class="btn" value="save">Enregistrer</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Connexion / création de compte -->
+  <dialog id="auth-dlg">
+    <form id="auth-form">
+      <h2 id="auth-title">Se connecter</h2>
+      <p class="muted small-text" id="auth-intro">Connectez-vous pour retrouver votre collection sur tous vos appareils.</p>
+      <div class="form-grid one">
+        <label data-auth="email">E-mail<input name="email" type="email" autocomplete="email" required></label>
+        <label data-auth="password">Mot de passe<input name="password" type="password" minlength="6" autocomplete="current-password" required></label>
+      </div>
+      <p class="form-msg" id="auth-msg" role="alert"></p>
+      <div class="dlg-actions">
+        <button type="button" class="link" id="auth-switch">Créer un compte</button>
+        <button type="button" class="link" id="auth-forgot">Mot de passe oublié</button>
+        <span class="spacer"></span>
+        <button type="button" class="btn ghost" id="auth-cancel">Annuler</button>
+        <button type="submit" class="btn" id="auth-submit">Se connecter</button>
       </div>
     </form>
   </dialog>
