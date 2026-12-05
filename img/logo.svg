@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Steelbook">
+  <defs>
+    <!-- métal brossé du boîtier -->
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef1f4"/>
+      <stop offset=".38" stop-color="#a7b2bc"/>
+      <stop offset=".55" stop-color="#f4f6f8"/>
+      <stop offset=".78" stop-color="#8794a0"/>
+      <stop offset="1" stop-color="#c3ccd4"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f6373"/>
+      <stop offset="1" stop-color="#7d8e9c"/>
+    </linearGradient>
+    <!-- disque -->
+    <radialGradient id="disc" cx=".5" cy=".5" r=".5">
+      <stop offset=".18" stop-color="#1b2227"/>
+      <stop offset=".2" stop-color="#dfe5ea"/>
+      <stop offset=".34" stop-color="#9aa7b2"/>
+      <stop offset=".62" stop-color="#e8edf1"/>
+      <stop offset=".86" stop-color="#7f8d99"/>
+      <stop offset="1" stop-color="#c9d1d8"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="front"><rect x="6" y="6" width="38" height="52" rx="6"/></clipPath>
+  </defs>
+
+  <!-- disque qui dépasse du boîtier -->
+  <circle cx="40" cy="32" r="19" fill="url(#disc)" stroke="#33434f" stroke-width="1.5"/>
+  <circle cx="40" cy="32" r="3.2" fill="#1b2227"/>
+
+  <!-- boîtier -->
+  <rect x="6" y="6" width="38" height="52" rx="6" fill="url(#steel)" stroke="#33434f" stroke-width="2"/>
+  <g clip-path="url(#front)">
+    <!-- tranche -->
+    <rect x="6" y="6" width="8" height="52" fill="url(#spine)"/>
+    <path d="M10 14v36" stroke="#c9d3db" stroke-width="1" stroke-linecap="round" opacity=".7"/>
+    <!-- reflet diagonal -->
+    <path d="M18 -4 L30 -4 L6 68 L-6 68 Z" fill="url(#sheen)" opacity=".55" transform="translate(16 0)"/>
+    <!-- emboss : cadre intérieur -->
+    <rect x="18" y="13" width="20" height="38" rx="2.5" fill="none" stroke="#5d6f7d" stroke-opacity=".45" stroke-width="1.4"/>
+  </g>
+  <path d="M14 6v52" stroke="#33434f" stroke-width="1.6"/>
+
+  <!-- point de veille (nouvelle sortie) -->
+  <circle cx="51" cy="11" r="6.5" fill="#d2463a" stroke="#fff" stroke-width="2.2"/>
+</svg>

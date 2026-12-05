@@ -49,8 +49,7 @@ a { color: inherit; }
 .top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 650; letter-spacing: -.01em; font-size: 17px; }
-.brand svg { width: 26px; height: 26px; fill: var(--accent); }
-.brand svg .in { fill: var(--bg); opacity: .75; }
+.brand img { width: 34px; height: 34px; display: block; }
 .brand em { font-style: normal; font-weight: 400; color: var(--muted); margin-left: 8px; font-size: 14px; }
 .tabs { display: flex; gap: 4px; background: var(--surface-2); padding: 4px; border-radius: 10px; }
 .tabs button { border: 0; background: transparent; color: var(--muted); font: inherit; font-weight: 550; padding: 6px 14px; border-radius: 7px; cursor: pointer; display: flex; align-items: center; gap: 6px; }
