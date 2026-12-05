@@ -47,6 +47,10 @@ a { color: inherit; }
 
 /* En-tête */
 .top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+/* encoches et barre d'état de l'iPhone en mode « app » */
+.top { padding-top: env(safe-area-inset-top); padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+.foot { padding-bottom: calc(40px + env(safe-area-inset-bottom)) !important; }
+.toast { bottom: calc(24px + env(safe-area-inset-bottom)) !important; }
 .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 650; letter-spacing: -.01em; font-size: 17px; }
 .brand img { width: 34px; height: 34px; display: block; }

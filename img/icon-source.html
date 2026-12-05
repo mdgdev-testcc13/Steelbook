@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- Source des icônes PNG (écran d'accueil iPhone / Android). Rendu avec Edge headless :
+     msedge --headless=new --window-size=512,512 --screenshot=img/icon-512.png "img/icon-source.html#512" -->
+<html><head><meta charset="utf-8"><style>
+  html, body { margin: 0; overflow: hidden; background: #141a1f; }
+  .icon {
+    position: absolute; left: 0; top: 0; width: var(--s); height: var(--s);
+    display: grid; place-items: center;
+    background: radial-gradient(circle at 30% 20%, #34414c 0%, #1c2329 60%, #141a1f 100%);
+  }
+  .icon img { width: 72%; height: 72%; filter: drop-shadow(0 calc(var(--s) * .03) calc(var(--s) * .04) rgba(0,0,0,.45)); }
+</style>
+<script>document.documentElement.style.setProperty('--s', (parseInt(location.hash.slice(1)) || 512) + 'px');</script>
+</head>
+<body><div class="icon"><img src="logo.svg" alt=""></div></body></html>
