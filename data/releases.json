@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-07T08:29:56.109Z",
+ "updatedAt": "2026-12-08T02:14:49.107Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com"
  ],
- "count": 1357,
+ "count": 1358,
  "errors": [],
  "releases": [
   {
@@ -492,6 +492,30 @@
    "modified": "2026-11-19T13:10:26.000Z",
    "firstSeen": "2026-12-04T22:02:38.009Z",
    "bumpedAt": "2026-11-19T13:10:26.000Z"
+  },
+  {
+   "id": "com-9298",
+   "source": "steelbook.com",
+   "title": "The Police Story Trilogy",
+   "platform": null,
+   "kind": "Film / Série",
+   "fullTitle": null,
+   "url": "https://steelbook.com/releases/the-police-story-trilogy/",
+   "image": "https://steelbook.com/wp-content/uploads/2026/11/Release-Police_Story-Featured-front-001-768x960.webp",
+   "releaseDate": "2027-01-18",
+   "datePrecision": "day",
+   "releaseText": "18 Jan 2027",
+   "publisher": "Eureka Entertainment",
+   "price": null,
+   "country": "Royaume-Uni",
+   "format": "4K UHD",
+   "finish": "Matte varnish",
+   "category": "Movies + TV",
+   "lastUpdate": null,
+   "published": "2026-11-11T07:10:48.000Z",
+   "modified": "2026-12-07T14:26:33.000Z",
+   "firstSeen": "2026-12-08T02:14:31.332Z",
+   "bumpedAt": "2026-12-07T14:26:33.000Z"
   },
   {
    "id": "pro-103704",
@@ -2206,7 +2230,7 @@
    "title": "Rocky",
    "fullTitle": "Rocky : un steelbook 4K en France",
    "url": "https://steelbookpro.fr/2026/08/21/rocky-steelbook-4k/",
-   "image": "https://steelbookpro.fr/wp-content/uploads/2026/08/Rocky-50eme-Anniversaire-Edition-Limitee-SteelBook-Blu-ray-4K-Ultra-HD.jpg",
+   "image": "https://steelbookpro.fr/wp-content/uploads/2026/08/Rocky-steelbook-4K-1.jpg",
    "releaseDate": "2026-11-25",
    "datePrecision": "day",
    "releaseText": "25 novembre 2026",
@@ -2217,9 +2241,10 @@
    "format": "4K UHD",
    "finish": null,
    "category": "News",
-   "lastUpdate": "liens amazon & Leclerc + finitions",
+   "lastUpdate": "aperçu + des ruptures",
    "published": "2026-08-21T07:48:40.000Z",
-   "firstSeen": "2026-12-04T22:02:38.008Z"
+   "firstSeen": "2026-12-04T22:02:38.008Z",
+   "bumpedAt": "2026-12-08T02:14:31.332Z"
   },
   {
    "id": "pro-102245",
