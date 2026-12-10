@@ -1,12 +1,56 @@
 {
- "updatedAt": "2026-12-09T11:39:14.178Z",
+ "updatedAt": "2026-12-10T03:17:38.855Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com"
  ],
- "count": 1359,
+ "count": 1361,
  "errors": [],
  "releases": [
+  {
+   "id": "pro-104133",
+   "source": "steelbookpro.fr",
+   "title": "Collateral",
+   "fullTitle": "Collateral : un steelbook 4K Manta Lab",
+   "url": "https://steelbookpro.fr/2026/12/09/collateral-un-steelbook-4k-manta-lab/",
+   "image": "https://steelbookpro.fr/wp-content/uploads/2016/02/attention1.png",
+   "releaseDate": "2027-02-28",
+   "datePrecision": "day",
+   "releaseText": "28 février 2027",
+   "publisher": "Manta Lab",
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "published": "2026-12-09T16:54:50.000Z",
+   "firstSeen": "2026-12-10T03:17:17.477Z",
+   "bumpedAt": "2026-12-10T03:17:16.477Z"
+  },
+  {
+   "id": "pro-104128",
+   "source": "steelbookpro.fr",
+   "title": "Shocker",
+   "fullTitle": "Shocker : un steelbook 4K en France",
+   "url": "https://steelbookpro.fr/2026/12/09/shocker-steelbook-4k/",
+   "image": "https://steelbookpro.fr/wp-content/uploads/2026/12/Shocker-steelbook-4K.jpeg",
+   "releaseDate": "2027-03-17",
+   "datePrecision": "day",
+   "releaseText": "17 mars 2027",
+   "publisher": "Studio Canal",
+   "price": "29,99 €",
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "published": "2026-12-09T15:20:12.000Z",
+   "firstSeen": "2026-12-10T03:17:17.477Z",
+   "bumpedAt": "2026-12-10T03:17:15.477Z"
+  },
   {
    "id": "pro-104116",
    "source": "steelbookpro.fr",
@@ -815,10 +859,10 @@
    "format": "4K UHD",
    "finish": null,
    "category": "News",
-   "lastUpdate": "précos amazon 32 euros + Leclerc",
+   "lastUpdate": "Baisse amazon, Leclerc, Cultura",
    "published": "2026-10-22T17:55:23.000Z",
    "firstSeen": "2026-12-04T22:02:38.008Z",
-   "bumpedAt": "2026-12-04T23:55:16.336Z"
+   "bumpedAt": "2026-12-10T03:17:17.477Z"
   },
   {
    "id": "pro-103395",
