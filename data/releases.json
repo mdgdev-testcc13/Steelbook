@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T08:31:29.246Z",
+ "updatedAt": "2026-12-11T15:20:43.400Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com",
@@ -8,37 +8,9 @@
   "dealabs.com",
   "hidefninja.com"
  ],
- "count": 1475,
- "errors": [
-  "hidefninja.com: 403 https://www.hidefninja.com/wp-json/wp/v2/posts?search=steelbook&per_page=20&page=1&_embed=wp:featuredmedia"
- ],
+ "count": 1496,
+ "errors": [],
  "releases": [
-  {
-   "id": "cbp-318669",
-   "source": "chocobonplan.com",
-   "type": "deal",
-   "title": "Les Ailes de l'Enfer",
-   "fullTitle": "Les Ailes de l'Enfer 4K Steelbook",
-   "url": "https://www.chocobonplan.com/bons-plans/blu-ray-4k-pas-cher-en-promo-qualite/films-4k/les-ailes-de-lenfer-4k-steelbook",
-   "image": "https://cdn.chocobonplan.com/medias/129262/les-ailes-de-lenfer-4k-steelbook-visuel-produit_20260922181927.png",
-   "price": "29,99 €",
-   "oldPrice": null,
-   "merchant": "Amazon",
-   "preorder": false,
-   "releaseDate": null,
-   "datePrecision": null,
-   "releaseText": null,
-   "publisher": null,
-   "country": "France",
-   "kind": "Film / Série",
-   "format": "4K UHD",
-   "finish": null,
-   "category": "Bon plan",
-   "lastUpdate": null,
-   "published": "2026-12-10T12:00:00.000Z",
-   "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-10T12:00:00.000Z"
-  },
   {
    "id": "cbp-318171",
    "source": "chocobonplan.com",
@@ -61,9 +33,87 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-10T11:59:00.000Z",
+   "published": "2026-12-11T12:00:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-10T11:59:00.000Z"
+   "bumpedAt": "2026-12-11T12:00:00.000Z"
+  },
+  {
+   "id": "cbp-311124",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "Danger immédiat",
+   "fullTitle": "Danger immédiat 4K Steelbook",
+   "url": "https://www.chocobonplan.com/bons-plans/blu-ray-4k-pas-cher-en-promo-qualite/films-4k/danger-immediat-4k-steelbook",
+   "image": "https://cdn.chocobonplan.com/medias/117144/danger-immediat-4k-steelbook-visuel-produit_20260602101418.png",
+   "price": "27,33 €",
+   "oldPrice": "29,99 €",
+   "merchant": "Amazon",
+   "preorder": false,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-11T11:59:00.000Z",
+   "firstSeen": "2026-12-11T08:21:59.369Z",
+   "bumpedAt": "2026-12-11T11:59:00.000Z"
+  },
+  {
+   "id": "cbp-319531",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "Mon nom est Personne",
+   "fullTitle": "Mon nom est Personne 4K Steelbook",
+   "url": "https://www.chocobonplan.com/bons-plans/precommandes-jeux-video-reserver-au-meilleur-prix/precommandes-blu-ray-4k/mon-nom-est-personne-4k-steelbook",
+   "image": "https://cdn.chocobonplan.com/medias/136729/mon-nom-est-personne-4k-steelbook-visuel-produit_20261211102312.png",
+   "price": "29,99 €",
+   "oldPrice": null,
+   "merchant": "Fnac",
+   "preorder": true,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-11T11:58:00.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-12-11T11:58:00.000Z"
+  },
+  {
+   "id": "cbp-318669",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "Les Ailes de l'Enfer",
+   "fullTitle": "Les Ailes de l'Enfer 4K Steelbook",
+   "url": "https://www.chocobonplan.com/bons-plans/blu-ray-4k-pas-cher-en-promo-qualite/films-4k/les-ailes-de-lenfer-4k-steelbook",
+   "image": "https://cdn.chocobonplan.com/medias/129262/les-ailes-de-lenfer-4k-steelbook-visuel-produit_20260922181927.png",
+   "price": "29,99 €",
+   "oldPrice": null,
+   "merchant": "Amazon",
+   "preorder": false,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-10T11:57:00.000Z",
+   "firstSeen": "2026-12-11T08:21:59.369Z",
+   "bumpedAt": "2026-12-10T11:57:00.000Z"
   },
   {
    "id": "cbp-318843",
@@ -87,9 +137,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-10T11:58:00.000Z",
+   "published": "2026-12-10T11:56:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-10T11:58:00.000Z"
+   "bumpedAt": "2026-12-10T11:56:00.000Z"
   },
   {
    "id": "pro-104152",
@@ -179,9 +229,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-09T11:57:00.000Z",
+   "published": "2026-12-09T11:55:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-09T11:57:00.000Z"
+   "bumpedAt": "2026-12-09T11:55:00.000Z"
   },
   {
    "id": "cbp-319450",
@@ -205,9 +255,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-08T11:56:00.000Z",
+   "published": "2026-12-08T11:54:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-08T11:56:00.000Z"
+   "bumpedAt": "2026-12-08T11:54:00.000Z"
   },
   {
    "id": "cbp-318942",
@@ -231,9 +281,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-08T11:55:00.000Z",
+   "published": "2026-12-08T11:53:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-08T11:55:00.000Z"
+   "bumpedAt": "2026-12-08T11:53:00.000Z"
   },
   {
    "id": "dlb-3481040",
@@ -383,9 +433,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-07T11:54:00.000Z",
+   "published": "2026-12-07T11:52:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-07T11:54:00.000Z"
+   "bumpedAt": "2026-12-07T11:52:00.000Z"
   },
   {
    "id": "cbp-319310",
@@ -409,9 +459,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-07T11:53:00.000Z",
+   "published": "2026-12-07T11:51:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-07T11:53:00.000Z"
+   "bumpedAt": "2026-12-07T11:51:00.000Z"
   },
   {
    "id": "cbp-315494",
@@ -435,9 +485,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-07T11:52:00.000Z",
+   "published": "2026-12-07T11:50:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-07T11:52:00.000Z"
+   "bumpedAt": "2026-12-07T11:50:00.000Z"
   },
   {
    "id": "cbp-300846",
@@ -461,9 +511,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-06T11:51:00.000Z",
+   "published": "2026-12-06T11:49:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-06T11:51:00.000Z"
+   "bumpedAt": "2026-12-06T11:49:00.000Z"
   },
   {
    "id": "cbp-318168",
@@ -487,9 +537,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-05T11:50:00.000Z",
+   "published": "2026-12-05T11:48:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-05T11:50:00.000Z"
+   "bumpedAt": "2026-12-05T11:48:00.000Z"
   },
   {
    "id": "cbp-317332",
@@ -513,9 +563,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-04T11:49:00.000Z",
+   "published": "2026-12-04T11:47:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-04T11:49:00.000Z"
+   "bumpedAt": "2026-12-04T11:47:00.000Z"
   },
   {
    "id": "cbp-309795",
@@ -539,9 +589,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-04T11:48:00.000Z",
+   "published": "2026-12-04T11:46:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-04T11:48:00.000Z"
+   "bumpedAt": "2026-12-04T11:46:00.000Z"
   },
   {
    "id": "cbp-314762",
@@ -565,9 +615,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-04T11:47:00.000Z",
+   "published": "2026-12-04T11:45:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-04T11:47:00.000Z"
+   "bumpedAt": "2026-12-04T11:45:00.000Z"
   },
   {
    "id": "dlb-3478347",
@@ -643,9 +693,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-03T11:46:00.000Z",
+   "published": "2026-12-03T11:44:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-03T11:46:00.000Z"
+   "bumpedAt": "2026-12-03T11:44:00.000Z"
   },
   {
    "id": "cbp-319313",
@@ -669,9 +719,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-03T11:45:00.000Z",
+   "published": "2026-12-03T11:43:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-03T11:45:00.000Z"
+   "bumpedAt": "2026-12-03T11:43:00.000Z"
   },
   {
    "id": "cbp-239348",
@@ -695,9 +745,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-03T11:44:00.000Z",
+   "published": "2026-12-03T11:42:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-03T11:44:00.000Z"
+   "bumpedAt": "2026-12-03T11:42:00.000Z"
   },
   {
    "id": "cbp-281846",
@@ -721,9 +771,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-03T11:43:00.000Z",
+   "published": "2026-12-03T11:41:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-03T11:43:00.000Z"
+   "bumpedAt": "2026-12-03T11:41:00.000Z"
   },
   {
    "id": "cbp-278715",
@@ -747,9 +797,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-03T11:42:00.000Z",
+   "published": "2026-12-03T11:40:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-03T11:42:00.000Z"
+   "bumpedAt": "2026-12-03T11:40:00.000Z"
   },
   {
    "id": "cbp-277747",
@@ -773,9 +823,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-03T11:41:00.000Z",
+   "published": "2026-12-03T11:39:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-03T11:41:00.000Z"
+   "bumpedAt": "2026-12-03T11:39:00.000Z"
   },
   {
    "id": "cbp-319387",
@@ -799,9 +849,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-03T11:40:00.000Z",
+   "published": "2026-12-03T11:38:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-03T11:40:00.000Z"
+   "bumpedAt": "2026-12-03T11:38:00.000Z"
   },
   {
    "id": "cbp-294197",
@@ -825,9 +875,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-03T11:39:00.000Z",
+   "published": "2026-12-03T11:37:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-03T11:39:00.000Z"
+   "bumpedAt": "2026-12-03T11:37:00.000Z"
   },
   {
    "id": "pro-104081",
@@ -895,9 +945,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-02T11:38:00.000Z",
+   "published": "2026-12-02T11:36:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-02T11:38:00.000Z"
+   "bumpedAt": "2026-12-02T11:36:00.000Z"
   },
   {
    "id": "pro-104060",
@@ -1039,9 +1089,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-30T11:37:00.000Z",
+   "published": "2026-11-30T11:35:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-30T11:37:00.000Z"
+   "bumpedAt": "2026-11-30T11:35:00.000Z"
   },
   {
    "id": "dlb-3475278",
@@ -1113,9 +1163,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-29T11:36:00.000Z",
+   "published": "2026-11-29T11:34:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-29T11:36:00.000Z"
+   "bumpedAt": "2026-11-29T11:34:00.000Z"
   },
   {
    "id": "cbp-264418",
@@ -1139,9 +1189,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-29T11:35:00.000Z",
+   "published": "2026-11-29T11:33:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-29T11:35:00.000Z"
+   "bumpedAt": "2026-11-29T11:33:00.000Z"
   },
   {
    "id": "dlb-3474447",
@@ -1213,9 +1263,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-28T11:34:00.000Z",
+   "published": "2026-11-28T11:32:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-28T11:34:00.000Z"
+   "bumpedAt": "2026-11-28T11:32:00.000Z"
   },
   {
    "id": "pro-104005",
@@ -1283,9 +1333,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-27T11:33:00.000Z",
+   "published": "2026-11-27T11:31:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-27T11:33:00.000Z"
+   "bumpedAt": "2026-11-27T11:31:00.000Z"
   },
   {
    "id": "cbp-315430",
@@ -1309,9 +1359,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-27T11:32:00.000Z",
+   "published": "2026-11-27T11:30:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-27T11:32:00.000Z"
+   "bumpedAt": "2026-11-27T11:30:00.000Z"
   },
   {
    "id": "cbp-283329",
@@ -1335,9 +1385,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-27T11:31:00.000Z",
+   "published": "2026-11-27T11:29:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-27T11:31:00.000Z"
+   "bumpedAt": "2026-11-27T11:29:00.000Z"
   },
   {
    "id": "cbp-292099",
@@ -1361,9 +1411,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-27T11:30:00.000Z",
+   "published": "2026-11-27T11:28:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-27T11:30:00.000Z"
+   "bumpedAt": "2026-11-27T11:28:00.000Z"
   },
   {
    "id": "pro-103989",
@@ -1409,9 +1459,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-26T11:29:00.000Z",
+   "published": "2026-11-26T11:27:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-26T11:29:00.000Z"
+   "bumpedAt": "2026-11-26T11:27:00.000Z"
   },
   {
    "id": "cbp-262717",
@@ -1435,9 +1485,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-26T11:28:00.000Z",
+   "published": "2026-11-26T11:26:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-26T11:28:00.000Z"
+   "bumpedAt": "2026-11-26T11:26:00.000Z"
   },
   {
    "id": "cbp-236407",
@@ -1461,9 +1511,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-26T11:27:00.000Z",
+   "published": "2026-11-26T11:25:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-26T11:27:00.000Z"
+   "bumpedAt": "2026-11-26T11:25:00.000Z"
   },
   {
    "id": "cbp-236342",
@@ -1487,9 +1537,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-26T11:26:00.000Z",
+   "published": "2026-11-26T11:24:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-26T11:26:00.000Z"
+   "bumpedAt": "2026-11-26T11:24:00.000Z"
   },
   {
    "id": "cbp-258723",
@@ -1513,9 +1563,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-26T11:25:00.000Z",
+   "published": "2026-11-26T11:23:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-26T11:25:00.000Z"
+   "bumpedAt": "2026-11-26T11:23:00.000Z"
   },
   {
    "id": "cbp-258720",
@@ -1539,9 +1589,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-26T11:24:00.000Z",
+   "published": "2026-11-26T11:22:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-26T11:24:00.000Z"
+   "bumpedAt": "2026-11-26T11:22:00.000Z"
   },
   {
    "id": "cbp-256960",
@@ -1565,9 +1615,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-26T11:23:00.000Z",
+   "published": "2026-11-26T11:21:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-26T11:23:00.000Z"
+   "bumpedAt": "2026-11-26T11:21:00.000Z"
   },
   {
    "id": "cbp-279097",
@@ -1591,35 +1641,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-11-26T11:22:00.000Z",
+   "published": "2026-11-26T11:20:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-26T11:22:00.000Z"
-  },
-  {
-   "id": "cbp-261573",
-   "source": "chocobonplan.com",
-   "type": "deal",
-   "title": "Kraven The Hunter",
-   "fullTitle": "Kraven The Hunter Blu Ray 4K Steelbook",
-   "url": "https://www.chocobonplan.com/bons-plans/blu-ray-4k-pas-cher-en-promo-qualite/films-4k/kraven-the-hunter-blu-ray-4k-steelbook",
-   "image": "https://cdn.chocobonplan.com/medias/80798/Kraven-The-Hunter-Blu-Ray-4K-Steelbook-US-Produit.png",
-   "price": "24,49 €",
-   "oldPrice": "34,99 €",
-   "merchant": "Fnac",
-   "preorder": false,
-   "releaseDate": null,
-   "datePrecision": null,
-   "releaseText": null,
-   "publisher": null,
-   "country": "France",
-   "kind": "Film / Série",
-   "format": "4K UHD",
-   "finish": null,
-   "category": "Bon plan",
-   "lastUpdate": null,
-   "published": "2026-11-26T11:21:00.000Z",
-   "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-26T11:21:00.000Z"
+   "bumpedAt": "2026-11-26T11:20:00.000Z"
   },
   {
    "id": "cbp-246133",
@@ -1646,6 +1670,32 @@
    "published": "2026-11-26T11:20:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
    "bumpedAt": "2026-11-26T11:20:00.000Z"
+  },
+  {
+   "id": "cbp-261573",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "Kraven The Hunter",
+   "fullTitle": "Kraven The Hunter Blu Ray 4K Steelbook",
+   "url": "https://www.chocobonplan.com/bons-plans/blu-ray-4k-pas-cher-en-promo-qualite/films-4k/kraven-the-hunter-blu-ray-4k-steelbook",
+   "image": "https://cdn.chocobonplan.com/medias/80798/Kraven-The-Hunter-Blu-Ray-4K-Steelbook-US-Produit.png",
+   "price": "24,49 €",
+   "oldPrice": "34,99 €",
+   "merchant": "Fnac",
+   "preorder": false,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-11-26T11:19:00.000Z",
+   "firstSeen": "2026-12-11T08:21:59.369Z",
+   "bumpedAt": "2026-11-26T11:19:00.000Z"
   },
   {
    "id": "cbp-308589",
@@ -2340,32 +2390,6 @@
    "published": "2026-11-23T10:55:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
    "bumpedAt": "2026-11-23T10:55:00.000Z"
-  },
-  {
-   "id": "cbp-311124",
-   "source": "chocobonplan.com",
-   "type": "deal",
-   "title": "Danger immédiat",
-   "fullTitle": "Danger immédiat 4K Steelbook",
-   "url": "https://www.chocobonplan.com/bons-plans/blu-ray-4k-pas-cher-en-promo-qualite/films-4k/danger-immediat-4k-steelbook",
-   "image": "https://cdn.chocobonplan.com/medias/117144/danger-immediat-4k-steelbook-visuel-produit_20260602101418.png",
-   "price": "29,99 €",
-   "oldPrice": null,
-   "merchant": "Amazon",
-   "preorder": false,
-   "releaseDate": null,
-   "datePrecision": null,
-   "releaseText": null,
-   "publisher": null,
-   "country": "France",
-   "kind": "Film / Série",
-   "format": "4K UHD",
-   "finish": null,
-   "category": "Bon plan",
-   "lastUpdate": null,
-   "published": "2026-11-23T10:54:00.000Z",
-   "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-11-23T10:54:00.000Z"
   },
   {
    "id": "pro-103917",
@@ -3498,6 +3522,31 @@
    "published": "2026-10-30T10:25:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
    "bumpedAt": "2026-10-30T10:25:00.000Z"
+  },
+  {
+   "id": "hdn-144165",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "The Uprising SteelBook Out Nov 3rd!",
+   "fullTitle": "The Uprising SteelBook Out Nov 3rd!",
+   "url": "https://www.hidefninja.com/2026/10/29/the-uprising-steelbook-out-nov-3rd/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2026/10/UprisingSteelBook-768x497.jpg",
+   "releaseDate": "2026-11-03",
+   "datePrecision": "day",
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": null,
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "Coming to home video in a lovely gloss SteelBook is The UPRISING out November 3rd! Order yours today from Amazon! – The Uprising 4K SteelBook Edition",
+   "published": "2026-10-30T02:04:30.000Z",
+   "modified": "2026-10-30T02:05:18.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-10-30T02:05:18.000Z"
   },
   {
    "id": "pro-103539",
@@ -4826,6 +4875,56 @@
    "firstSeen": "2026-12-04T22:02:38.008Z"
   },
   {
+   "id": "hdn-144036",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "DC Villains 6-Film Limited Edition 4K Ultra HD SteelBook Library Case (Amazon Exclusive) Releases In October",
+   "fullTitle": "DC Villains 6-Film Limited Edition 4K Ultra HD SteelBook Library Case (Amazon Exclusive) Releases In October",
+   "url": "https://www.hidefninja.com/2026/09/04/dc-villains-6-film-limited-edition-4k-ultra-hd-steelbook-library-case-amazon-exclusive-releases-in-october/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2026/09/dcvillainssteelbook-768x410.jpg",
+   "releaseDate": "2026-10-01",
+   "datePrecision": "month",
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "Coming October 27th as an Amazon Exclusive is the DC Villains 6 Film SteelBook Library Set on 4K Ultra HD Blu-ray! Lock in your pre-order today and get the lowest price when it ships – DC Villains SteelBook Set Available",
+   "published": "2026-09-04T15:26:07.000Z",
+   "modified": "2026-09-04T15:27:34.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-09-04T15:27:34.000Z"
+  },
+  {
+   "id": "hdn-144018",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "SteelBook.com Gets A Fresh New Look!",
+   "fullTitle": "SteelBook.com Gets A Fresh New Look!",
+   "url": "https://www.hidefninja.com/2026/09/03/steelbook-com-gets-a-fresh-new-look/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2026/09/IMG_9114-768x512.jpg",
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": null,
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "One of the flashiest forms of media that sits on our shelves just got a newly improved/revamped website, SteelBook! That’s right, SteelBook.com just got a sleek new upgrade and I must say it’s making me want to just take",
+   "published": "2026-09-03T11:07:01.000Z",
+   "modified": "2026-09-03T14:57:19.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-09-03T14:57:19.000Z"
+  },
+  {
    "id": "pro-102514",
    "source": "steelbookpro.fr",
    "title": "Avatar Aang",
@@ -5279,6 +5378,31 @@
    "bumpedAt": "2026-12-08T02:14:31.332Z"
   },
   {
+   "id": "hdn-143809",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "Coming In October VAN HELSING on 4K SteelBook!",
+   "fullTitle": "Coming In October VAN HELSING on 4K SteelBook!",
+   "url": "https://www.hidefninja.com/2026/08/19/coming-in-october-van-helsing-on-4k-steelbook/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2026/08/vanhelsingsteelbook-768x512.jpg",
+   "releaseDate": "2026-10-01",
+   "datePrecision": "month",
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "Out October 6th will be this special edition for VAN HELSING! The fun flick that was early in Hugh Jackman’s rise to stardom comes in a premium SteelBook edition! Speaking of rises to stardom VAN HELSING also features th",
+   "published": "2026-08-19T20:28:02.000Z",
+   "modified": "2026-08-16T20:37:50.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-08-16T20:37:50.000Z"
+  },
+  {
    "id": "pro-102245",
    "source": "steelbookpro.fr",
    "title": "The Crow (1994)",
@@ -5319,6 +5443,31 @@
    "lastUpdate": null,
    "published": "2026-08-17T10:32:00.000Z",
    "firstSeen": "2026-12-04T22:02:38.008Z"
+  },
+  {
+   "id": "hdn-143806",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "He-man and the Masters of the Universe Blu-ray SteelBook Coming Soon",
+   "fullTitle": "He-man and the Masters of the Universe Blu-ray SteelBook Coming Soon",
+   "url": "https://www.hidefninja.com/2026/08/16/143806/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2026/08/HemanSeriesSteelBook-768x276.jpg",
+   "releaseDate": "2026-11-03",
+   "datePrecision": "day",
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "Blu-ray",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "Coming November 3rd is this epic Blu-ray SteelBook edition of the 2002-2004 series of He-Man & The Masters of the Universe! A cult favorite among He-Man fans and now finally a premium edition for these old new age classi",
+   "published": "2026-08-16T20:27:06.000Z",
+   "modified": "2026-08-21T16:29:44.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-08-21T16:29:44.000Z"
   },
   {
    "id": "pro-102226",
@@ -5384,6 +5533,31 @@
    "published": "2026-08-12T07:44:54.000Z",
    "firstSeen": "2026-12-04T22:02:38.008Z",
    "bumpedAt": "2026-12-04T23:55:46.336Z"
+  },
+  {
+   "id": "hdn-143803",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "American Pie 2 4K SteelBook Out Now!",
+   "fullTitle": "American Pie 2 4K SteelBook Out Now!",
+   "url": "https://www.hidefninja.com/2026/08/11/american-pie-2-4k-steelbook-out-now/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2026/08/AMP2-768x513.jpg",
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "Out now on Amazon you can order American Pie 2 on 4K Blu-ray SteelBook which comes in a great combo pack edition. Another sweet release that matches the first American Pie SteelBook. Order yours HERE TODAY!",
+   "published": "2026-08-11T20:10:56.000Z",
+   "modified": "2026-08-16T20:17:27.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-08-16T20:17:27.000Z"
   },
   {
    "id": "pro-102150",
@@ -5988,6 +6162,31 @@
    "lastUpdate": "précos saison 3 amazon (rupture ailleurs)",
    "published": "2026-07-21T19:00:48.000Z",
    "firstSeen": "2026-12-04T22:02:38.008Z"
+  },
+  {
+   "id": "hdn-142701",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "Mortal Kombat 2 4K SteelBook Walmart Exclusive Releases July 28th",
+   "fullTitle": "Mortal Kombat 2 4K SteelBook Walmart Exclusive Releases July 28th",
+   "url": "https://www.hidefninja.com/2026/07/20/mortal-kombat-2-4k-steelbook-walmart-exclusive-releases-july-28th/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2026/07/mk2steelbook.png",
+   "releaseDate": "2026-07-28",
+   "datePrecision": "day",
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "Coming July 28th is the sequel hit to the much acclaimed Mortal Kombat, Mortal Kombat 2! Walmart has the exclusive on this gloss SteelBook of Mortal Kombat 2 in glorious 4k! Check it out HERE at Walmart.",
+   "published": "2026-07-20T21:19:10.000Z",
+   "modified": "2026-07-20T21:19:10.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-07-20T21:19:10.000Z"
   },
   {
    "id": "pro-101779",
@@ -29488,6 +29687,31 @@
    "firstSeen": "2026-12-04T22:02:38.008Z"
   },
   {
+   "id": "hdn-142517",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "Eraser 4K SteelBook Out Now!",
+   "fullTitle": "Eraser 4K SteelBook Out Now!",
+   "url": "https://www.hidefninja.com/2026/07/02/eraser-4k-steelbook-out-now/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2026/07/erasersteelbook-768x448.jpg",
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "Out now in a lovely 4K SteelBook is another famed film in the Arnold Schwarzenegger catalog. ERASER starring the above mentioned Arnold & Vanessa Williams. The 4K release features both Dolby Vision and Dolby Atmos. You c",
+   "published": "2026-07-02T18:30:31.000Z",
+   "modified": "2026-07-02T18:30:32.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-07-02T18:30:32.000Z"
+  },
+  {
    "id": "pro-101362",
    "source": "steelbookpro.fr",
    "title": "Star Trek Premier Contact",
@@ -30415,6 +30639,56 @@
    "firstSeen": "2026-12-04T22:02:38.009Z"
   },
   {
+   "id": "hdn-142490",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "Steven Spielberg: The Spotlight Collection – Limited Edition Steelbook Library Case Available June 9th",
+   "fullTitle": "Steven Spielberg: The Spotlight Collection – Limited Edition Steelbook Library Case Available June 9th",
+   "url": "https://www.hidefninja.com/2026/05/19/steven-spielberg-the-spotlight-collection-limited-edition-steelbook-library-case-available-june-9th/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2026/05/SpielbergSteelBookSet-768x457.jpg",
+   "releaseDate": "2026-06-09",
+   "datePrecision": "day",
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": null,
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "Steven Spielberg is Hollywood’s most visionary director, whose career has defined modern cinema. Steven Spielberg: The Spotlight Collection includes eight of his most iconic films—Jaws, Close Encounters of the Third Kind",
+   "published": "2026-05-19T13:46:53.000Z",
+   "modified": "2026-05-19T13:47:39.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-05-19T13:47:39.000Z"
+  },
+  {
+   "id": "hdn-142486",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "TALLADEGA NIGHTS: The Ballad of Ricky Bobby Out August 4th on SteelBook!",
+   "fullTitle": "TALLADEGA NIGHTS: The Ballad of Ricky Bobby Out August 4th on SteelBook!",
+   "url": "https://www.hidefninja.com/2026/05/19/talladega-nights-the-ballad-of-ricky-bobby-out-august-4th-on-steelbook/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2026/05/TalladegaNightsSteelbook-768x497.jpg",
+   "releaseDate": "2026-08-04",
+   "datePrecision": "day",
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": null,
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "Out August 4th TALLADEGA NIGHTS: The Ballad of Ricky Bobby is celebrating its 20th Anniversary Edition, and what better way than in a collectible SteelBook edition! Check out the disc details and information below! DISC ",
+   "published": "2026-05-19T13:28:58.000Z",
+   "modified": "2026-05-19T13:41:02.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-05-19T13:41:02.000Z"
+  },
+  {
    "id": "pro-100464",
    "source": "steelbookpro.fr",
    "title": "South Park Le Film",
@@ -30774,6 +31048,31 @@
    "firstSeen": "2026-12-04T22:02:38.009Z"
   },
   {
+   "id": "hdn-142481",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "IT CAME FROM OUTER SPACE STEELBOOK SET FOR RELEASE!",
+   "fullTitle": "IT CAME FROM OUTER SPACE STEELBOOK SET FOR RELEASE!",
+   "url": "https://www.hidefninja.com/2026/04/23/it-came-from-outer-space-steelbook-set-for-release/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2026/04/ItcamefromouterspaceSteelBook-768x497.jpg",
+   "releaseDate": "2026-05-05",
+   "datePrecision": "day",
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": null,
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "The 1953 classic is coming to 4k Ultra HD Blu-ray in a lovely SteelBook case that is also accompanied by a Blu-ray Disc and Digital Copy. This drop dead gorgeous edition is set to release May 5th and can be pre-ordered n",
+   "published": "2026-04-23T13:44:50.000Z",
+   "modified": "2026-04-23T13:44:50.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-04-23T13:44:50.000Z"
+  },
+  {
    "id": "pro-100099",
    "source": "steelbookpro.fr",
    "title": "Jumpers",
@@ -31045,6 +31344,56 @@
    "lastUpdate": null,
    "published": "2026-04-14T07:26:48.000Z",
    "firstSeen": "2026-12-04T22:02:38.009Z"
+  },
+  {
+   "id": "hdn-142469",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "SLEEPERS RELEASES TO 4K STEELBOOK ON APRIL 21st!",
+   "fullTitle": "SLEEPERS RELEASES TO 4K STEELBOOK ON APRIL 21st!",
+   "url": "https://www.hidefninja.com/2026/04/12/sleepers-releases-to-4k-steelbook-on-april-21st/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2026/04/sleepers4ksteelbook-768x497.jpg",
+   "releaseDate": "2026-04-21",
+   "datePrecision": "day",
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "Barry Levinson’s SLEEPERS releases to 4K in a classy SteelBook edition featuring Dolby Vision and a DTS HD Master 5.1 audio track. The SteelBook is packed with NEW Special Features and Digital Copy as well. A star studde",
+   "published": "2026-04-12T22:46:22.000Z",
+   "modified": "2026-04-12T22:46:23.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-04-12T22:46:23.000Z"
+  },
+  {
+   "id": "hdn-142464",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "Carlito’s Way 4K SteelBook Out Now!",
+   "fullTitle": "Carlito’s Way 4K SteelBook Out Now!",
+   "url": "https://www.hidefninja.com/2026/04/12/carlitos-way-4k-steelbook-out-now/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2026/04/carlitosway4ksteelbook-768x462.jpg",
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "Out now is the classic CARLITO’S WAY in a glorious 4K SteelBook! Brian De Palma and Al Pacino team up for another banger after the critically acclaimed hit SCARFACE. The film features an ensemble cast and what better way",
+   "published": "2026-04-12T22:16:09.000Z",
+   "modified": "2026-04-12T22:26:56.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-04-12T22:26:56.000Z"
   },
   {
    "id": "pro-99877",
@@ -31936,6 +32285,31 @@
    "bumpedAt": "2026-12-04T23:56:02.336Z"
   },
   {
+   "id": "hdn-140350",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "28 Years Later: The Bone Temple Releases ON 4K UHD STEELBOOK, BLU-RAY & DVD APRIL 21ST",
+   "fullTitle": "28 Years Later: The Bone Temple Releases ON 4K UHD STEELBOOK, BLU-RAY & DVD APRIL 21ST",
+   "url": "https://www.hidefninja.com/2026/02/16/28-years-later-the-bone-temple-releases-on-4k-uhd-steelbook-blu-ray-dvd-april-21st/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2026/02/28yearslater4ksteelbook-768x432.jpg",
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "SYNOPSIS:Expanding upon the world created by Danny Boyle and Alex Garland in 28 Years Later—but turning that world on its head—Nia DaCosta directs 28 Years Later: The Bone Temple. In a continuation of the epic story, Dr.",
+   "published": "2026-02-16T16:32:08.000Z",
+   "modified": "2026-02-16T16:36:21.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-02-16T16:36:21.000Z"
+  },
+  {
    "id": "pro-98982",
    "source": "steelbookpro.fr",
    "title": "Da Vinci Code",
@@ -32590,6 +32964,31 @@
    "firstSeen": "2026-12-04T22:02:38.009Z"
   },
   {
+   "id": "hdn-140328",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "Predator Badlands 4K SteelBook® Drops Feb. 17th",
+   "fullTitle": "Predator Badlands 4K SteelBook® Drops Feb. 17th",
+   "url": "https://www.hidefninja.com/2025/12/30/predator-badlands-4k-steelbook-drops-feb-17th/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2025/12/unnamed-768x379.png",
+   "releaseDate": "2026-01-06",
+   "datePrecision": "day",
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "A bold new chapter in the legendary Predator franchise arrives January 6 when Predator: Badlands unleashes its pulse-pounding sci-fi action on Digital including Prime Video, Apple TV, and Fandango at Home. The hunt conti",
+   "published": "2025-12-30T15:54:07.000Z",
+   "modified": "2026-01-20T16:48:47.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-01-20T16:48:47.000Z"
+  },
+  {
    "id": "pro-98307",
    "source": "steelbookpro.fr",
    "title": "The Relic First Guardian",
@@ -32693,6 +33092,31 @@
    "lastUpdate": "baisse Leclerc / Cultura",
    "published": "2025-12-24T12:24:49.000Z",
    "firstSeen": "2026-12-04T22:02:38.009Z"
+  },
+  {
+   "id": "hdn-140293",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "FIRST LOOK: BUGONIA 4K SteelBook Inside Art",
+   "fullTitle": "FIRST LOOK: BUGONIA 4K SteelBook Inside Art",
+   "url": "https://www.hidefninja.com/2025/12/23/first-look-bugonia-4k-steelbook-inside-art/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2025/12/bugoniaSteelbook-768x497.jpg",
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "Hi-Def Ninja Sneak Peek – Today we get to show off the INSIDE ART of the upcoming BUGONIA 4K SteelBook! BUGONIA stars EMMA STONE & JESSE PLEMONS and is billed as a black comedy, but also has its fair share of sci-fi and ",
+   "published": "2025-12-23T06:07:00.000Z",
+   "modified": "2026-01-20T16:48:52.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-01-20T16:48:52.000Z"
   },
   {
    "id": "pro-98223",
@@ -32800,6 +33224,31 @@
    "firstSeen": "2026-12-04T22:02:38.009Z"
   },
   {
+   "id": "hdn-140280",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "Physical XS Introduction",
+   "fullTitle": "Physical XS Introduction",
+   "url": "https://www.hidefninja.com/2025/12/17/physical-xs-introduction/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2025/11/Steels-768x422.png",
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": null,
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "We wanted to take a moment to introduce you to a new channel that is worth your viewing time. Physical XS brought to you by Adeniyi plans to showcase SteelBooks® in a way never done before with in depth reviews from the ",
+   "published": "2025-12-17T13:00:00.000Z",
+   "modified": "2026-01-20T16:48:57.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-01-20T16:48:57.000Z"
+  },
+  {
    "id": "pro-98133",
    "source": "steelbookpro.fr",
    "title": "Silent Night, Deadly Night (2025)",
@@ -32840,6 +33289,31 @@
    "lastUpdate": "37,99 euros",
    "published": "2025-12-15T16:24:24.000Z",
    "firstSeen": "2026-12-04T22:02:38.008Z"
+  },
+  {
+   "id": "hdn-140288",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "Tron Ares 4K SteelBook Set for January 6th!",
+   "fullTitle": "Tron Ares 4K SteelBook Set for January 6th!",
+   "url": "https://www.hidefninja.com/2025/12/12/tron-ares-4k-steelbook-set-for-january-6th/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2025/12/TronAresSteelBook-768x392.jpg",
+   "releaseDate": "2026-01-06",
+   "datePrecision": "day",
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "TRON ARES marks another film in the Tron universe! Set to release January 6th in a 4K Blu-ray & Blu-ray combo pack with digital copy included. TRON ARES comes to home video with both Dolby Vision and Dolby Atmos so it’s ",
+   "published": "2025-12-12T20:20:16.000Z",
+   "modified": "2026-01-20T16:49:02.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-01-20T16:49:02.000Z"
   },
   {
    "id": "pro-98007",
@@ -32947,6 +33421,31 @@
    "firstSeen": "2026-12-04T22:02:38.009Z"
   },
   {
+   "id": "hdn-140284",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "Bugonia 4K SteelBook Arrives December 23rd!",
+   "fullTitle": "Bugonia 4K SteelBook Arrives December 23rd!",
+   "url": "https://www.hidefninja.com/2025/12/03/bugonia-4k-steelbook-arrives-december-23rd/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2025/12/bugoniaSteelbook-768x497.jpg",
+   "releaseDate": "2025-12-23",
+   "datePrecision": "day",
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "The 4K Home Video release of BUGONIA is set to arrive on December 23rd in a combo pack that includes the 4K Ultra HD Blu-ray, Blu-ray & Digital copy. BUGONIA comes to us packed with a Dolby Atmos track that is sure to im",
+   "published": "2025-12-04T03:05:34.000Z",
+   "modified": "2026-01-20T16:49:09.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-01-20T16:49:09.000Z"
+  },
+  {
    "id": "pro-97912",
    "source": "steelbookpro.fr",
    "title": "Superman (2025)",
@@ -33008,6 +33507,31 @@
    "lastUpdate": null,
    "published": "2025-12-01T18:30:50.000Z",
    "firstSeen": "2026-12-04T22:02:38.009Z"
+  },
+  {
+   "id": "hdn-140275",
+   "source": "hidefninja.com",
+   "type": "news",
+   "title": "Out December 9th: The Blues Brothers 4K SteelBook for 45th Anniversary!",
+   "fullTitle": "Out December 9th: The Blues Brothers 4K SteelBook for 45th Anniversary!",
+   "url": "https://www.hidefninja.com/2025/11/29/out-december-9th-the-blues-brothers-4k-steelbook-for-45th-anniversary/",
+   "image": "https://www.hidefninja.com/wp-content/uploads/2025/11/bluesBrotherSteelBook-768x432.jpg",
+   "releaseDate": "2025-12-09",
+   "datePrecision": "day",
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "From the one and only John Landis comes the 45th Anniversary Blues Brothers 4K SteelBook release! The SteelBook releases contains the Ultra HD 4K Blu-ray Disc, Blu-ray Disc & Digital Copy! The audio track at it’s highest",
+   "published": "2025-11-29T13:19:00.000Z",
+   "modified": "2026-01-20T16:49:14.000Z",
+   "firstSeen": "2026-12-11T15:20:22.640Z",
+   "bumpedAt": "2026-01-20T16:49:14.000Z"
   },
   {
    "id": "pro-97706",
