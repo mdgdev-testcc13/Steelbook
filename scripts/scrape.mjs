@@ -427,7 +427,15 @@ async function scrapeDealabs() {
 async function scrapeHdn(pages) {
   const out = [];
   for (let p = 1; p <= pages; p++) {
-    const r = await get(`https://www.hidefninja.com/wp-json/wp/v2/posts?search=steelbook&per_page=20&page=${p}&_embed=wp:featuredmedia`, { json: true });
+    let r;
+    try {
+      r = await get(`https://www.hidefninja.com/wp-json/wp/v2/posts?search=steelbook&per_page=20&page=${p}&_embed=wp:featuredmedia`, { json: true, retries: 0 });
+    } catch (e) {
+      // le site limite les requêtes : on garde ce qui a déjà été lu, et on réessaiera au prochain passage
+      if (p === 1) throw e;
+      console.warn(`\nhidefninja.com : page ${p} refusée (${e.message.split(' ')[0]}), arrêt`);
+      break;
+    }
     if (!r || !Array.isArray(r.body) || !r.body.length) break;
     for (const x of r.body) {
       const title = decode(x.title?.rendered || '').trim();

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T08:30:36.329Z",
+ "updatedAt": "2026-12-11T08:31:29.246Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com",
@@ -10,7 +10,7 @@
  ],
  "count": 1475,
  "errors": [
-  "hidefninja.com: 403 https://www.hidefninja.com/wp-json/wp/v2/posts?search=steelbook&per_page=20&page=2&_embed=wp:featuredmedia"
+  "hidefninja.com: 403 https://www.hidefninja.com/wp-json/wp/v2/posts?search=steelbook&per_page=20&page=1&_embed=wp:featuredmedia"
  ],
  "releases": [
   {
