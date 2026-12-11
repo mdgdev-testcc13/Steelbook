@@ -1,8 +1,8 @@
 // Récupère les sorties steelbook depuis steelbookpro.fr (flux RSS), steelbook.com (API WordPress),
-// chocobonplan.com (bons plans steelbook) et blu-ray.com (flux RSS filtrés)
+// chocobonplan.com et dealabs.com (bons plans steelbook), blu-ray.com (flux RSS filtrés) et hidefninja.com (actus)
 // et les fusionne dans data/releases.json. Node >= 18, aucune dépendance.
 //
-// Usage : node scripts/scrape.mjs [--pages-fr=N] [--pages-com=N] [--pages-cbp=N] [--enrich=N]
+// Usage : node scripts/scrape.mjs [--pages-fr=N] [--pages-com=N] [--pages-cbp=N] [--pages-hdn=N] [--enrich=N]
 //   Par défaut : mise à jour incrémentale (premières pages seulement).
 //   Pour un premier remplissage : --pages-fr=40 --pages-com=10 --enrich=2000
 
@@ -19,6 +19,7 @@ const PAGES_FR = Number(args['pages-fr'] ?? 5);   // 10 articles par page
 const PAGES_COM = Number(args['pages-com'] ?? 2); // 100 fiches par page
 const ENRICH = Number(args['enrich'] ?? 150);     // pages steelbook.com lues au maximum par exécution
 const PAGES_CBP = Number(args['pages-cbp'] ?? 2); // ~20 bons plans par page
+const PAGES_HDN = Number(args['pages-hdn'] ?? 1); // 20 articles par page
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -305,14 +306,24 @@ async function scrapeCbp(pages) {
 // Leurs pages HTML refusent les scripts : seuls les flux RSS publics sont lus.
 const BR_FEEDS = ['https://www.blu-ray.com/rss/newsfeed.xml', 'https://www.blu-ray.com/rss/newreleasesfeed.xml'];
 
-// « scheduled to arrive on the market on February 23 » : l'année est déduite de la date de l'article
+// Dates de sortie dans un texte anglais, sans année : « on the market on February 23 », « Out Nov 3rd »,
+// « Releases July 28th », « Coming In October ». L'année est déduite de la date de l'article.
+const EN_MONTH = '(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)';
+const CUE = '(?:on|out|releases?|released|available|arrives?|arriving|coming|due|street date)';
 function inferDate(text, pub) {
-  const m = text.match(/(?:on the market on|on)\s+(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})(?:,?\s+(20\d\d))?/i);
-  if (!m) return null;
-  const month = MONTHS[m[1].toLowerCase()];
-  let year = m[3] ? +m[3] : new Date(pub).getUTCFullYear();
-  if (!m[3] && month < new Date(pub).getUTCMonth() + 1) year++;
-  return { date: `${year}-${pad(month)}-${pad(m[2])}`, precision: 'day' };
+  const base = new Date(pub);
+  const withYear = (month, y) => {
+    if (y) return +y;
+    let year = base.getUTCFullYear();
+    if (month < base.getUTCMonth() + 1 - 1) year++; // un mois passé = l'année suivante
+    return year;
+  };
+  const monthNum = name => MONTHS[name.toLowerCase()] || MONTHS[name.toLowerCase().slice(0, 3)];
+  let m = text.match(new RegExp(`\\b${CUE}(?:\\s+(?:on|in|the market on))?\\s+${EN_MONTH}\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?\\b(?:,?\\s+(20\\d\\d))?`, 'i'));
+  if (m) { const mo = monthNum(m[1]); return { date: `${withYear(mo, m[3])}-${pad(mo)}-${pad(m[2])}`, precision: 'day' }; }
+  m = text.match(new RegExp(`\\b${CUE}\\s+(?:in|this)\\s+${EN_MONTH}\\b(?:\\s+(20\\d\\d))?`, 'i'));
+  if (m) { const mo = monthNum(m[1]); return { date: `${withYear(mo, m[2])}-${pad(mo)}-01`, precision: 'month' }; }
+  return null;
 }
 
 async function scrapeBluray() {
@@ -356,6 +367,102 @@ async function scrapeBluray() {
   return out;
 }
 
+// ---------- dealabs.com (bons plans de la communauté, flux RSS des groupes Blu-ray) ----------
+const DEALABS_FEEDS = ['https://www.dealabs.com/rss/groupe/blu-ray', 'https://www.dealabs.com/rss/groupe/blu-ray-4k'];
+
+function cleanDealTitle(t) {
+  return t
+    .replace(/\((?:vendeur tiers|via [^)]*)\)/gi, '')
+    .replace(/,?\s*(?:en\s+)?[ée]dition\s+(?:bo[iî]tier\s+)?(?:limit[ée]e\s+)?steel\s?book/gi, '')
+    .replace(/\b(?:coffret|steel\s?book|blu-?ray|4k|ultra[- ]?hd|uhd|dvd|[ée]dition limit[ée]e|\+ goodies|goodies)\b/gi, '')
+    .replace(/^[\s:+\-–;,]+|[\s:+\-–;,]+$/g, '')
+    .replace(/\s*[+;]\s*(?=[+;]|$)/g, '')
+    .replace(/^\s*-\s*/, '').replace(/\s{2,}/g, ' ').trim();
+}
+
+async function scrapeDealabs() {
+  const out = [], seen = new Set();
+  for (const feed of DEALABS_FEEDS) {
+    const r = await get(feed);
+    if (!r) continue;
+    for (const it of r.body.split('<item>').slice(1)) {
+      const g = re => (it.match(re) || [])[1];
+      const fullTitle = decode(g(/<title><!\[CDATA\[([\s\S]*?)\]\]><\/title>/) || g(/<title>([\s\S]*?)<\/title>/) || '').trim();
+      if (!/steel\s?book/i.test(fullTitle)) continue;
+      const link = decode(g(/<link>([\s\S]*?)<\/link>/) || '').trim().replace(/\?utm_.*$/, '');
+      const num = link.match(/-(\d+)$/)?.[1];
+      if (!num || seen.has(num)) continue;
+      seen.add(num);
+      const merchant = it.match(/<pepper:merchant[^>]*name="([^"]*)"/)?.[1];
+      const price = it.match(/<pepper:merchant[^>]*price="([^"]*)"/)?.[1];
+      const img = g(/<media:content[^>]*url="([^"]+)"/);
+      const pub = g(/<pubDate>([\s\S]*?)<\/pubDate>/);
+      out.push({
+        id: 'dlb-' + num,
+        source: 'dealabs.com',
+        type: 'deal',
+        title: cleanDealTitle(fullTitle) || fullTitle,
+        fullTitle,
+        url: link,
+        image: img ? img.replace(/\/re\/\d+x\d+\/qt\/\d+\//, '/re/768x768/qt/60/') : null,
+        price: price ? decode(price).replace(/\s*€$/, '').trim() + ' €' : null,
+        oldPrice: null,
+        merchant: merchant ? decode(merchant) : null,
+        preorder: /pr[ée]co/i.test(fullTitle),
+        releaseDate: null, datePrecision: null, releaseText: null,
+        publisher: null, country: 'France',
+        kind: GAME_RE.test(fullTitle) && !/blu-?ray|4k|dvd/i.test(fullTitle) ? 'Jeu vidéo' : 'Film / Série',
+        format: detectFormat(fullTitle),
+        finish: null, category: 'Bon plan', lastUpdate: null,
+        published: pub ? new Date(pub).toISOString() : null,
+      });
+    }
+    await sleep(1000);
+  }
+  console.log(`dealabs.com : ${out.length} bons plans steelbook`);
+  return out;
+}
+
+// ---------- hidefninja.com (actus steelbook, API WordPress publique) ----------
+async function scrapeHdn(pages) {
+  const out = [];
+  for (let p = 1; p <= pages; p++) {
+    const r = await get(`https://www.hidefninja.com/wp-json/wp/v2/posts?search=steelbook&per_page=20&page=${p}&_embed=wp:featuredmedia`, { json: true });
+    if (!r || !Array.isArray(r.body) || !r.body.length) break;
+    for (const x of r.body) {
+      const title = decode(x.title?.rendered || '').trim();
+      if (!/steel\s?book/i.test(title + ' ' + (x.excerpt?.rendered || ''))) continue;
+      const published = x.date_gmt ? new Date(x.date_gmt + 'Z').toISOString() : null;
+      const excerpt = strip(x.excerpt?.rendered || '').replace(/\s*(?:Read More|Continue reading).*$/i, '');
+      const d = inferDate(title, published || Date.now()) || inferDate(excerpt, published || Date.now());
+      const media = x._embedded?.['wp:featuredmedia']?.[0];
+      out.push({
+        id: 'hdn-' + x.id,
+        source: 'hidefninja.com',
+        type: 'news',
+        title,
+        fullTitle: title,
+        url: x.link,
+        image: media?.media_details?.sizes?.medium_large?.source_url || media?.source_url || null,
+        releaseDate: d?.date || null, datePrecision: d?.precision || null, releaseText: null,
+        publisher: null, price: null, country: null,
+        kind: GAME_RE.test(title) ? 'Jeu vidéo' : 'Film / Série',
+        format: detectFormat(title),
+        finish: null, category: 'News', lastUpdate: null,
+        summary: excerpt.slice(0, 220),
+        published,
+        modified: x.modified_gmt ? new Date(x.modified_gmt + 'Z').toISOString() : null,
+      });
+    }
+    const total = Number(r.headers.get('x-wp-totalpages') || pages);
+    process.stdout.write(`\rhidefninja.com : page ${p}/${Math.min(pages, total)} (${out.length})`);
+    if (p >= total) break;
+    await sleep(1000);
+  }
+  console.log();
+  return out;
+}
+
 // Les anciennes fiches steelbook.com ont un contenu vide dans l'API : on lit la page publique.
 async function enrichCom(list, max) {
   let n = 0;
@@ -392,8 +499,8 @@ async function main() {
   const map = new Map(existing.releases.map(r => [r.id, r]));
   const before = map.size;
 
-  const SOURCES = ['steelbookpro.fr', 'steelbook.com', 'chocobonplan.com', 'blu-ray.com'];
-  const results = await Promise.allSettled([scrapePro(PAGES_FR), scrapeCom(PAGES_COM), scrapeCbp(PAGES_CBP), scrapeBluray()]);
+  const SOURCES = ['steelbookpro.fr', 'steelbook.com', 'chocobonplan.com', 'blu-ray.com', 'dealabs.com', 'hidefninja.com'];
+  const results = await Promise.allSettled([scrapePro(PAGES_FR), scrapeCom(PAGES_COM), scrapeCbp(PAGES_CBP), scrapeBluray(), scrapeDealabs(), scrapeHdn(PAGES_HDN)]);
   const errors = [];
   for (const [i, res] of results.entries()) {
     if (res.status === 'rejected') { errors.push(`${SOURCES[i]}: ${res.reason?.message}`); continue; }

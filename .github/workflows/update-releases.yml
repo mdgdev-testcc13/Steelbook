@@ -22,8 +22,8 @@ jobs:
         with:
           node-version: 20
 
-      - name: Récupérer steelbookpro.fr et steelbook.com
-        run: node scripts/scrape.mjs --pages-fr=5 --pages-com=2 --enrich=150
+      - name: Récupérer les sources (steelbookpro, steelbook.com, Chocobonplan, Dealabs, blu-ray.com, Hi-Def Ninja)
+        run: node scripts/scrape.mjs --pages-fr=5 --pages-com=2 --enrich=150 --pages-hdn=1
 
       - name: Commit si nouveautés
         run: |
