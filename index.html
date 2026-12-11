@@ -94,6 +94,10 @@
           <div class="stats" id="stats"></div>
         </div>
         <div class="actions">
+          <button class="btn ghost" data-scan="collection" title="Scanner le code-barres d'un steelbook">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 8v8M10 8v8M13 8v8M16 8v8"/></svg>
+            Scanner
+          </button>
           <button class="btn" data-add="collection">+ Ajouter un steelbook</button>
           <div class="menu">
             <button class="btn ghost" aria-haspopup="true" id="menu-btn">Sauvegarde</button>
@@ -124,7 +128,13 @@
           <h1>Wishlist</h1>
           <p class="muted">Les steelbooks à surveiller ou à précommander.</p>
         </div>
-        <div class="actions"><button class="btn" data-add="wishlist">+ Ajouter</button></div>
+        <div class="actions">
+          <button class="btn ghost" data-scan="wishlist" title="Scanner un code-barres">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 8v8M10 8v8M13 8v8M16 8v8"/></svg>
+            Scanner
+          </button>
+          <button class="btn" data-add="wishlist">+ Ajouter</button>
+        </div>
       </div>
       <div class="grid" id="grid-wishlist"></div>
     </section>
@@ -160,6 +170,7 @@
         <label data-only="wishlist">Prix visé (€)<input name="targetPrice" type="number" step="0.01" min="0"></label>
         <label class="span2">Image (URL)<input name="image" type="url" placeholder="https://…"></label>
         <label class="span2">Lien<input name="url" type="url" placeholder="https://…"></label>
+        <label class="span2">Code-barres (EAN)<input name="ean" inputmode="numeric" pattern="[0-9]{8,13}" placeholder="13 chiffres sous le code-barres"></label>
         <label class="span2">Notes<textarea name="notes" rows="3" placeholder="Numéro, finition, exclusivité…"></textarea></label>
       </div>
       <div class="dlg-actions">
@@ -169,6 +180,39 @@
         <button type="submit" class="btn" value="save">Enregistrer</button>
       </div>
     </form>
+  </dialog>
+
+  <!-- Scan de code-barres -->
+  <dialog id="scan-dlg" class="scan-dlg">
+    <div class="scan-body">
+      <div class="scan-head">
+        <h2 id="scan-title">Scanner un steelbook</h2>
+        <button type="button" class="icon-btn" id="scan-close" aria-label="Fermer">✕</button>
+      </div>
+
+      <div id="scan-step-camera">
+        <div class="scan-video">
+          <video id="scan-video" playsinline muted></video>
+          <div class="scan-frame"></div>
+          <p class="scan-hint" id="scan-hint">Placez le code-barres dans le cadre</p>
+        </div>
+        <form class="scan-manual" id="scan-manual">
+          <input name="code" inputmode="numeric" autocomplete="off" placeholder="…ou tapez les chiffres du code-barres" aria-label="Code-barres">
+          <button class="btn" type="submit">OK</button>
+        </form>
+      </div>
+
+      <div id="scan-step-pick" hidden>
+        <p class="muted small-text">Code <strong id="scan-code"></strong> pas encore connu. Choisissez le steelbook correspondant : le code sera mémorisé pour les prochains scans.</p>
+        <input type="search" id="scan-search" placeholder="Titre du steelbook…" autocomplete="off">
+        <div class="pick-list" id="scan-results"></div>
+        <div class="dlg-actions">
+          <button type="button" class="link" id="scan-again">Scanner un autre code</button>
+          <span class="spacer"></span>
+          <button type="button" class="btn ghost" id="scan-manual-add">Saisir à la main</button>
+        </div>
+      </div>
+    </div>
   </dialog>
 
   <!-- Connexion / création de compte -->

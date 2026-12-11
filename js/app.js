@@ -1,5 +1,6 @@
 // Steelbook — veille & collection. JavaScript sans dépendance (Supabase chargé à la demande).
 import * as cloud from './cloud.js';
+import { startScan, normalizeCode, cameraAvailable } from './scanner.js';
 
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
@@ -261,15 +262,17 @@ for (const list of ['collection', 'wishlist']) {
 // ---------- dialogue ----------
 const dlg = $('#dlg'), form = $('#item-form');
 let editing = null;
-function openDialog(list, item = null) {
-  editing = { list, item };
+// prefill : valeurs proposées pour un nouvel élément (après un scan, par exemple)
+function openDialog(list, item = null, prefill = null) {
+  editing = { list, item, prefill };
   form.reset();
   $('#dlg-title').textContent = item ? 'Modifier' : list === 'collection' ? 'Ajouter un steelbook' : 'Ajouter à la wishlist';
   $$('[data-only]').forEach(el => el.hidden = el.dataset.only !== list);
   $('#dlg-delete').hidden = !item;
-  if (item) for (const el of form.elements) if (el.name && item[el.name] != null) {
-    if (el.tagName === 'SELECT' && ![...el.options].some(o => o.value === item[el.name])) el.add(new Option(item[el.name]));
-    el.value = item[el.name];
+  const values = item || prefill;
+  if (values) for (const el of form.elements) if (el.name && values[el.name] != null && values[el.name] !== '') {
+    if (el.tagName === 'SELECT' && ![...el.options].some(o => o.value === values[el.name])) el.add(new Option(values[el.name]));
+    el.value = values[el.name];
   }
   dlg.showModal();
   form.elements.title.focus();
@@ -281,11 +284,18 @@ form.addEventListener('submit', e => {
   const data = Object.fromEntries(new FormData(form));
   data.title = data.title.trim();
   if (!data.title) return;
-  const { list, item } = editing;
-  if (item) Object.assign(item, data);
-  else store[list].unshift({ uid: uid(), sourceId: null, addedAt: new Date().toISOString(), ...data });
+  const { list, item, prefill } = editing;
+  data.ean = normalizeCode(data.ean) || (data.ean || '').replace(/\D/g, '');
+  let saved;
+  if (item) saved = Object.assign(item, data);
+  else store[list].unshift(saved = { uid: uid(), sourceId: prefill?.sourceId || null, addedAt: new Date().toISOString(), ...data });
   save(); dlg.close(); refresh();
   toast(item ? 'Modifications enregistrées' : 'Ajouté');
+  // le code-barres est mémorisé pour que le prochain scan le reconnaisse directement
+  if (saved.ean) cloud.rememberBarcode({
+    ean: saved.ean, title: saved.title, format: saved.format || null, publisher: saved.publisher || null,
+    country: saved.country || null, image: saved.image || null, url: saved.url || null, source_id: saved.sourceId || null,
+  });
 });
 $('#dlg-delete').addEventListener('click', () => {
   const { list, item } = editing;
@@ -298,6 +308,110 @@ function refresh() {
   view === 'releases' ? renderReleases() : renderList(view);
 }
 
+// ---------- scan de code-barres ----------
+const scanDlg = $('#scan-dlg');
+let scanList = 'collection', stopCamera = null, scannedCode = null;
+
+function showScanStep(step) {
+  $('#scan-step-camera').hidden = step !== 'camera';
+  $('#scan-step-pick').hidden = step !== 'pick';
+}
+
+async function openScanner(list) {
+  scanList = list;
+  $('#scan-title').textContent = list === 'collection' ? 'Scanner un steelbook' : 'Scanner pour la wishlist';
+  $('#scan-manual').reset();
+  showScanStep('camera');
+  if (!scanDlg.open) scanDlg.showModal();
+  startCamera();
+}
+
+function startCamera() {
+  stopCamera?.();
+  const hint = $('#scan-hint');
+  if (!cameraAvailable()) { hint.textContent = 'Caméra indisponible ici : tapez le code ci-dessous.'; return; }
+  hint.textContent = 'Placez le code-barres dans le cadre';
+  startScan($('#scan-video'), handleCode, err => {
+    hint.textContent = err?.name === 'NotAllowedError'
+      ? "Accès à la caméra refusé : autorisez-la dans les réglages, ou tapez le code."
+      : 'Caméra indisponible : tapez le code ci-dessous.';
+  }).then(stop => { stopCamera = stop; });
+}
+
+function closeScanner() { stopCamera?.(); stopCamera = null; if (scanDlg.open) scanDlg.close(); }
+$$('[data-scan]').forEach(b => b.addEventListener('click', () => openScanner(b.dataset.scan)));
+$('#scan-close').addEventListener('click', closeScanner);
+scanDlg.addEventListener('close', () => { stopCamera?.(); stopCamera = null; });
+$('#scan-again').addEventListener('click', () => { showScanStep('camera'); startCamera(); });
+$('#scan-manual').addEventListener('submit', e => {
+  e.preventDefault();
+  const code = normalizeCode(e.target.elements.code.value);
+  if (!code) return toast('Code-barres invalide (8 ou 13 chiffres)');
+  stopCamera?.();
+  handleCode(code);
+});
+
+async function handleCode(code) {
+  scannedCode = code;
+  // 1. déjà dans la collection ou la wishlist ?
+  const inCollection = store.collection.find(i => i.ean === code);
+  if (inCollection) { closeScanner(); toast(`Déjà dans votre collection : ${inCollection.title}`); return openDialog('collection', inCollection); }
+  const inWish = store.wishlist.find(i => i.ean === code);
+  if (inWish && scanList === 'collection') {
+    closeScanner();
+    store.wishlist = store.wishlist.filter(x => x !== inWish);
+    store.collection.unshift({ ...inWish, addedAt: new Date().toISOString() });
+    save(); refresh();
+    return toast(`« ${inWish.title} » passé de la wishlist à la collection`);
+  }
+  // 2. code déjà associé (mémoire partagée)
+  $('#scan-hint').textContent = 'Recherche…';
+  const known = await cloud.lookupBarcode(code);
+  if (known) {
+    closeScanner();
+    return openDialog(scanList, null, {
+      title: known.title, format: known.format, publisher: known.publisher, country: known.country,
+      image: known.image, url: known.url, ean: code, sourceId: known.source_id,
+    });
+  }
+  // 3. inconnu : on choisit le steelbook dans le catalogue
+  $('#scan-code').textContent = code;
+  $('#scan-search').value = '';
+  renderPick('');
+  showScanStep('pick');
+  setTimeout(() => $('#scan-search').focus(), 50);
+}
+
+function renderPick(q) {
+  const box = $('#scan-results');
+  const nq = norm(q.trim());
+  if (nq.length < 2) { box.innerHTML = '<div class="pick-empty">Tapez au moins 2 lettres du titre.</div>'; return; }
+  const words = nq.split(/\s+/);
+  const seen = new Set();
+  const hits = releases
+    .filter(r => r.type !== 'news' && words.every(w => norm(`${r.title} ${r.fullTitle}`).includes(w)))
+    .sort((a, b) => (a.type === 'deal') - (b.type === 'deal') || (b.releaseDate || '').localeCompare(a.releaseDate || ''))
+    .filter(r => { const k = norm(r.title) + '|' + (r.country || ''); if (seen.has(k)) return false; seen.add(k); return true; })
+    .slice(0, 12);
+  box.innerHTML = hits.length ? hits.map(r => `
+    <button type="button" class="pick" data-id="${esc(r.id)}">
+      ${r.image ? `<img src="${esc(r.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '<span class="pick-ph"></span>'}
+      <span><b>${esc(r.title)}</b><small>${esc([r.format, r.country, r.publisher, fmtRelease(r)].filter(Boolean).join(' · '))}</small></span>
+    </button>`).join('')
+    : '<div class="pick-empty">Aucun steelbook trouvé. Utilisez « Saisir à la main ».</div>';
+}
+$('#scan-search').addEventListener('input', e => renderPick(e.target.value));
+$('#scan-results').addEventListener('click', e => {
+  const b = e.target.closest('.pick'); if (!b) return;
+  const r = releases.find(x => x.id === b.dataset.id); if (!r) return;
+  closeScanner();
+  openDialog(scanList, null, { ...fromRelease(r), ean: scannedCode });
+});
+$('#scan-manual-add').addEventListener('click', () => {
+  closeScanner();
+  openDialog(scanList, null, { title: $('#scan-search').value.trim(), ean: scannedCode });
+});
+
 // ---------- sauvegarde ----------
 $('#menu-btn').addEventListener('click', e => { e.stopPropagation(); $('#menu-pop').hidden = !$('#menu-pop').hidden; });
 document.addEventListener('click', e => { if (!e.target.closest('.menu')) $('#menu-pop').hidden = true; });
@@ -309,7 +423,7 @@ function download(name, text, type) {
 const stamp = () => new Date().toISOString().slice(0, 10);
 $('#export').addEventListener('click', () => download(`steelbook-collection-${stamp()}.json`, JSON.stringify(store, null, 2), 'application/json'));
 $('#export-csv').addEventListener('click', () => {
-  const cols = ['title', 'format', 'publisher', 'country', 'releaseDate', 'pricePaid', 'purchaseDate', 'condition', 'notes', 'url'];
+  const cols = ['title', 'format', 'publisher', 'country', 'releaseDate', 'pricePaid', 'purchaseDate', 'condition', 'ean', 'notes', 'url'];
   const csv = [cols.join(';'), ...store.collection.map(i => cols.map(c => `"${String(i[c] ?? '').replace(/"/g, '""')}"`).join(';'))].join('\n');
   download(`steelbook-collection-${stamp()}.csv`, '﻿' + csv, 'text/csv');
 });

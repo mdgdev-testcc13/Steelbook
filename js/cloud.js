@@ -100,3 +100,21 @@ export async function flush() {
 }
 export const hasPending = () => !!pending;
 export const pushNow = doc => { pending = doc; return flush(); };
+
+// ---------- mémoire partagée des codes-barres ----------
+// Table steelbook_barcodes (voir supabase/schema.sql). Si elle n'existe pas encore, on ignore.
+export async function lookupBarcode(ean) {
+  if (!sb || !user) return null;
+  try {
+    const { data, error } = await sb.from('steelbook_barcodes').select('*').eq('ean', ean).maybeSingle();
+    if (error) return null;
+    return data;
+  } catch { return null; }
+}
+
+export async function rememberBarcode(row) {
+  if (!sb || !user || !row?.ean) return;
+  try {
+    await sb.from('steelbook_barcodes').upsert(row, { onConflict: 'ean', ignoreDuplicates: true });
+  } catch { /* facultatif */ }
+}
