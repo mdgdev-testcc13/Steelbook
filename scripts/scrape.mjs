@@ -1,7 +1,8 @@
-// Récupère les sorties steelbook depuis steelbookpro.fr (flux RSS) et steelbook.com (API WordPress)
+// Récupère les sorties steelbook depuis steelbookpro.fr (flux RSS), steelbook.com (API WordPress),
+// chocobonplan.com (bons plans steelbook) et blu-ray.com (flux RSS filtrés)
 // et les fusionne dans data/releases.json. Node >= 18, aucune dépendance.
 //
-// Usage : node scripts/scrape.mjs [--pages-fr=N] [--pages-com=N] [--enrich=N]
+// Usage : node scripts/scrape.mjs [--pages-fr=N] [--pages-com=N] [--pages-cbp=N] [--enrich=N]
 //   Par défaut : mise à jour incrémentale (premières pages seulement).
 //   Pour un premier remplissage : --pages-fr=40 --pages-com=10 --enrich=2000
 
@@ -17,6 +18,7 @@ const args = Object.fromEntries(process.argv.slice(2).map(a => a.replace(/^--/, 
 const PAGES_FR = Number(args['pages-fr'] ?? 5);   // 10 articles par page
 const PAGES_COM = Number(args['pages-com'] ?? 2); // 100 fiches par page
 const ENRICH = Number(args['enrich'] ?? 150);     // pages steelbook.com lues au maximum par exécution
+const PAGES_CBP = Number(args['pages-cbp'] ?? 2); // ~20 bons plans par page
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -245,6 +247,115 @@ async function scrapeCom(pages) {
   return out;
 }
 
+// ---------- chocobonplan.com (bons plans steelbook) ----------
+const CBP_CAT = 'https://www.chocobonplan.com/bons-plans/c/steelbook-blu-ray-4k-pas-cher-en-promo-qualite';
+const euroFmt = s => s ? s.replace(/\s|€/g, '').replace('.', ',') + ' €' : null;
+
+function parseCbpCard(a, idx, pageDate) {
+  const g = re => (a.match(re) || [])[1];
+  const id = g(/^[^>]*data-id="(\d+)"/);
+  const rawTitle = strip(g(/box-corner__title">([\s\S]*?)<\/h2>/) || '');
+  if (!id || !/steel/i.test(rawTitle)) return null;
+  const preorder = /pr[ée]commande/i.test(rawTitle);
+  const fullTitle = rawTitle.replace(/\[\s*pr[ée]commande\s*\]\s*/i, '').trim();
+  const title = fullTitle
+    .replace(/\s*(blu[- ]?ray\s*)?(4k\s*)?(uhd\s*)?steelbook(\s*4k)?/i, '')
+    .replace(/\s*[ée]dition limit[ée]e/i, '').replace(/\s{2,}/g, ' ').trim() || fullTitle;
+  const date = g(/datetime="(\d{4}-\d\d-\d\d)/);
+  return {
+    id: 'cbp-' + id,
+    source: 'chocobonplan.com',
+    type: 'deal',
+    title,
+    fullTitle,
+    url: g(/<a href="(https:\/\/www\.chocobonplan\.com\/bons-plans\/[^"]+)">\s*<h2/) || CBP_CAT,
+    image: g(/<img src="(https:\/\/cdn\.chocobonplan\.com\/medias\/[^"]+)"/) || null,
+    price: euroFmt(g(/price__promotion[^>]*>([^<]+)</)),
+    oldPrice: euroFmt(g(/price__del[^>]*>([^<]+)</)),
+    merchant: strip(g(/box-corner__subtitle">([\s\S]*?)<span/) || '').replace(/^@\s*/, '') || null,
+    preorder,
+    releaseDate: null, datePrecision: null, releaseText: null,
+    publisher: null, country: 'France',
+    kind: 'Film / Série',
+    format: detectFormat(fullTitle) || '4K UHD',
+    finish: null, category: 'Bon plan', lastUpdate: null,
+    // même jour : on décale de quelques minutes pour garder l'ordre de la page
+    published: date ? new Date(Date.parse(date + 'T12:00:00Z') - (pageDate + idx) * 60000).toISOString() : null,
+  };
+}
+
+async function scrapeCbp(pages) {
+  const out = [];
+  for (let p = 1; p <= pages; p++) {
+    const r = await get(p === 1 ? CBP_CAT : `${CBP_CAT}/page/${p}`);
+    if (!r) break;
+    const cards = r.body.split(/<article class="box-corner\s+box-bp/).slice(1).map(a => a.slice(0, a.indexOf('</article>')));
+    if (!cards.length) break;
+    for (const c of cards) {
+      try { const d = parseCbpCard(c, out.length, 0); if (d) out.push(d); } catch (e) { console.warn('cbp: carte ignorée', e.message); }
+    }
+    process.stdout.write(`\rchocobonplan.com : page ${p}/${pages} (${out.length})`);
+    await sleep(1000);
+  }
+  console.log();
+  return out;
+}
+
+// ---------- blu-ray.com (flux RSS, filtrés sur « steelbook ») ----------
+// Leurs pages HTML refusent les scripts : seuls les flux RSS publics sont lus.
+const BR_FEEDS = ['https://www.blu-ray.com/rss/newsfeed.xml', 'https://www.blu-ray.com/rss/newreleasesfeed.xml'];
+
+// « scheduled to arrive on the market on February 23 » : l'année est déduite de la date de l'article
+function inferDate(text, pub) {
+  const m = text.match(/(?:on the market on|on)\s+(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})(?:,?\s+(20\d\d))?/i);
+  if (!m) return null;
+  const month = MONTHS[m[1].toLowerCase()];
+  let year = m[3] ? +m[3] : new Date(pub).getUTCFullYear();
+  if (!m[3] && month < new Date(pub).getUTCMonth() + 1) year++;
+  return { date: `${year}-${pad(month)}-${pad(m[2])}`, precision: 'day' };
+}
+
+async function scrapeBluray() {
+  const out = [];
+  for (const feed of BR_FEEDS) {
+    const r = await get(feed);
+    if (!r) continue;
+    const isReleases = /newreleases/.test(feed);
+    for (const it of r.body.split('<item>').slice(1)) {
+      const g = re => (it.match(re) || [])[1];
+      const title = decode(g(/<title>([\s\S]*?)<\/title>/) || '').trim();
+      const desc = strip(decode(g(/<description>([\s\S]*?)<\/description>/) || ''));
+      if (!/steel\s?book/i.test(title + ' ' + desc)) continue;
+      const url = g(/<link>([\s\S]*?)<\/link>/)?.trim();
+      const pub = g(/<pubDate>([\s\S]*?)<\/pubDate>/);
+      const published = pub ? new Date(pub).toISOString() : null;
+      // fiche « nouvelle sortie » : « Studio | 2025 | 197 mins | Rated PG-13 | Dec 08, 2026 »
+      const meta = isReleases ? desc.split(/\s*\|\s*/) : [];
+      const d = isReleases ? parseDate(desc.match(/\b[A-Z][a-z]{2}\s+\d{1,2},\s+20\d\d\b/)?.[0] || '') : inferDate(desc, published || Date.now());
+      out.push({
+        id: 'br-' + (url?.match(/(\d+)\/?$/)?.[1] || url?.match(/id=(\d+)/)?.[1] || url),
+        source: 'blu-ray.com',
+        type: isReleases ? 'release' : 'news',
+        title: title.replace(/\s*\((?:Blu-ray|4K|SteelBook)[^)]*\)/gi, '').replace(/\s+(4K|Blu-ray|SteelBook)\b/gi, '').trim() || title,
+        fullTitle: title,
+        url,
+        image: null,
+        releaseDate: d?.date || null, datePrecision: d?.precision || null, releaseText: null,
+        publisher: isReleases ? meta[0] || null : null,
+        price: null, country: null,
+        kind: GAME_RE.test(title) ? 'Jeu vidéo' : 'Film / Série',
+        format: detectFormat(title) || null,
+        finish: null, category: isReleases ? 'Nouvelle sortie' : 'News', lastUpdate: null,
+        summary: desc.replace(/Read full article at Blu-ray\.com/i, '').slice(0, 220),
+        published,
+      });
+    }
+    await sleep(1000);
+  }
+  console.log(`blu-ray.com : ${out.length} entrées steelbook`);
+  return out;
+}
+
 // Les anciennes fiches steelbook.com ont un contenu vide dans l'API : on lit la page publique.
 async function enrichCom(list, max) {
   let n = 0;
@@ -281,10 +392,11 @@ async function main() {
   const map = new Map(existing.releases.map(r => [r.id, r]));
   const before = map.size;
 
-  const results = await Promise.allSettled([scrapePro(PAGES_FR), scrapeCom(PAGES_COM)]);
+  const SOURCES = ['steelbookpro.fr', 'steelbook.com', 'chocobonplan.com', 'blu-ray.com'];
+  const results = await Promise.allSettled([scrapePro(PAGES_FR), scrapeCom(PAGES_COM), scrapeCbp(PAGES_CBP), scrapeBluray()]);
   const errors = [];
   for (const [i, res] of results.entries()) {
-    if (res.status === 'rejected') { errors.push(`${['steelbookpro.fr', 'steelbook.com'][i]}: ${res.reason?.message}`); continue; }
+    if (res.status === 'rejected') { errors.push(`${SOURCES[i]}: ${res.reason?.message}`); continue; }
     for (const [idx, r] of res.value.entries()) {
       const old = map.get(r.id);
       // garde les infos trouvées précédemment (enrichissement) si la nouvelle valeur est vide
@@ -310,7 +422,7 @@ async function main() {
 
   const data = {
     updatedAt: new Date().toISOString(),
-    sources: ['steelbookpro.fr', 'steelbook.com'],
+    sources: SOURCES,
     count: all.length,
     errors,
     releases: all,
@@ -318,7 +430,7 @@ async function main() {
   await mkdir(dirname(OUT), { recursive: true });
   await writeFile(OUT, JSON.stringify(data, null, 1));
   console.log(`OK : ${all.length} fiches (${all.length - before} nouvelles).`);
-  if (errors.length) { console.error('Erreurs :', errors); if (errors.length === 2) process.exit(1); }
+  if (errors.length) { console.error('Erreurs :', errors); if (errors.length === SOURCES.length) process.exit(1); }
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) main();

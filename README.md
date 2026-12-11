@@ -2,9 +2,12 @@
 
 Web app sobre pour suivre les sorties de steelbooks et gérer sa collection.
 
-- **Sorties** : agrégées automatiquement depuis [steelbookpro.fr](https://steelbookpro.fr) (flux RSS) et
-  [steelbook.com](https://steelbook.com) (API WordPress publique). Filtres par période (à venir, annonces
-  récentes, tout le catalogue), source, type (film / jeu), format et pays.
+- **Sorties** : agrégées automatiquement depuis [steelbookpro.fr](https://steelbookpro.fr) (flux RSS),
+  [steelbook.com](https://steelbook.com) (API WordPress publique) et [blu-ray.com](https://www.blu-ray.com)
+  (flux RSS news et nouvelles sorties, filtrés sur « steelbook »). Filtres par période (à venir, dernières
+  actus, annonces récentes, tout le catalogue), source, type (film / jeu), format et pays.
+- **Bons plans** : la catégorie steelbook de [Chocobonplan](https://www.chocobonplan.com) (prix, prix barré,
+  enseigne, précommandes).
 - **Collection** : ajout en un clic depuis une sortie, ou manuellement (titre, format, éditeur, pays,
   prix payé, date d'achat, état, image, notes). Statistiques, recherche, tri.
 - **Wishlist** : steelbooks à surveiller, avec prix visé ; « Je l'ai » les passe en collection.

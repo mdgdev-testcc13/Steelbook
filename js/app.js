@@ -24,7 +24,8 @@ const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 
 let releases = [];
 let shown = PAGE;
 const today = new Date(); today.setHours(0, 0, 0, 0);
-const todayISO = today.toISOString().slice(0, 10);
+// date locale (toISOString passerait en UTC et décalerait d'un jour en France)
+const todayISO = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
 
 // ---------- format ----------
 const fmtDay = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' });
@@ -90,9 +91,12 @@ const findIn = (list, r) => store[list].find(x => x.sourceId === r.id);
 
 function releaseCard(r) {
   const owned = findIn('collection', r), wished = findIn('wishlist', r);
-  const meta = [r.format, r.platform, r.country, r.publisher, r.price].filter(Boolean);
+  const deal = r.type === 'deal';
+  const meta = deal ? [r.format, r.merchant && '@ ' + r.merchant] : [r.format, r.platform, r.country, r.publisher, r.price];
   const badges = [
-    isNew(r) && '<span class="badge new">Nouveau</span>',
+    deal && (r.preorder ? '<span class="badge deal">Précommande</span>' : '<span class="badge deal">Bon plan</span>'),
+    !deal && r.type === 'news' && '<span class="badge">News</span>',
+    !deal && isNew(r) && '<span class="badge new">Nouveau</span>',
     owned && '<span class="badge owned">Possédé</span>',
     !owned && wished && '<span class="badge wish">Wishlist</span>',
     r.finish && `<span class="badge">${esc(r.finish)}</span>`,
@@ -100,9 +104,12 @@ function releaseCard(r) {
   return `<article class="card" data-id="${esc(r.id)}">
     <a class="cover" href="${esc(r.url)}" target="_blank" rel="noopener">${cover(r)}<div class="badges">${badges}</div></a>
     <div class="body">
-      <div class="date ${isPast(r) ? 'past' : ''}">${esc(fmtRelease(r))}</div>
+      ${deal
+        ? `<div class="price-line"><strong>${esc(r.price || '')}</strong>${r.oldPrice ? `<del>${esc(r.oldPrice)}</del>` : ''}<span class="ago">${esc(r.published ? fmtAgo(r.published) : '')}</span></div>`
+        : `<div class="date ${isPast(r) ? 'past' : ''}">${esc(fmtRelease(r))}</div>`}
       <h3 class="title"><a href="${esc(r.url)}" target="_blank" rel="noopener" title="${esc(r.fullTitle || r.title)}">${esc(r.title)}</a></h3>
-      <div class="meta">${meta.map(m => `<span>${esc(m)}</span>`).join('')}</div>
+      <div class="meta">${meta.filter(Boolean).map(m => `<span>${esc(m)}</span>`).join('')}</div>
+      ${r.summary ? `<div class="notes">${esc(r.summary)}…</div>` : ''}
       ${r.lastUpdate ? `<div class="update">MAJ : ${esc(r.lastUpdate)}</div>` : ''}
       <div class="src">${esc(r.source)}${$('#f-period').value === 'news' && newsKey(r) ? ' · actu ' + esc(fmtAgo(newsKey(r))) : ''}</div>
       <div class="card-actions">
@@ -145,12 +152,18 @@ function filteredReleases() {
     (!country || (r.country || '').split(', ').includes(country)) &&
     (!q || norm(`${r.title} ${r.fullTitle} ${r.publisher} ${r.country}`).includes(q)));
 
+  // les bons plans ont leur propre vue ; ils restent aussi dans « Dernières actus »
+  if (period === 'deals') list = list.filter(r => r.type === 'deal');
+  else if (period !== 'news') list = list.filter(r => r.type !== 'deal');
+
   if (period === 'upcoming') {
     const recentCut = Date.now() - 90 * DAY;
     list = list.filter(r => r.releaseDate ? !isPast(r) : r.published && Date.parse(r.published) > recentCut);
     list.sort((a, b) => sortKey(a, '9999').localeCompare(sortKey(b, '9999')) || (b.published || '').localeCompare(a.published || ''));
   } else if (period === 'news') {
     list.sort((a, b) => newsKey(b).localeCompare(newsKey(a)));
+  } else if (period === 'deals') {
+    list.sort((a, b) => (b.published || '').localeCompare(a.published || ''));
   } else if (period === 'recent') {
     list.sort((a, b) => (b.published || '').localeCompare(a.published || ''));
   } else {
@@ -177,7 +190,8 @@ function fromRelease(r) {
   return {
     uid: uid(), sourceId: r.id, title: r.title, format: r.format || '', publisher: r.publisher || '',
     country: r.country || '', releaseDate: r.datePrecision === 'day' ? r.releaseDate : '',
-    image: r.image || '', url: r.url || '', notes: '', addedAt: new Date().toISOString(),
+    image: r.image || '', url: r.url || '', notes: r.merchant ? `Vu à ${r.price} chez ${r.merchant}` : '',
+    addedAt: new Date().toISOString(),
   };
 }
 
