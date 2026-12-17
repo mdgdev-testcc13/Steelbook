@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T13:22:50.041Z",
+ "updatedAt": "2026-12-17T22:13:27.736Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com",
@@ -9,9 +9,7 @@
   "hidefninja.com"
  ],
  "count": 1520,
- "errors": [
-  "steelbook.com: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
- ],
+ "errors": [],
  "releases": [
   {
    "id": "dlb-3487947",
@@ -4470,10 +4468,10 @@
    "format": "4K UHD",
    "finish": null,
    "category": "News",
-   "lastUpdate": "visuel du spécial fnac + des baisses de 5 euros",
+   "lastUpdate": "visuel complet du spécial fnac",
    "published": "2026-10-21T08:02:33.000Z",
    "firstSeen": "2026-12-04T22:02:38.008Z",
-   "bumpedAt": "2026-12-04T23:55:43.336Z"
+   "bumpedAt": "2026-12-17T22:13:11.874Z"
   },
   {
    "id": "pro-103383",
