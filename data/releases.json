@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T22:13:27.736Z",
+ "updatedAt": "2026-12-18T05:33:49.409Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com",
@@ -9,7 +9,9 @@
   "hidefninja.com"
  ],
  "count": 1520,
- "errors": [],
+ "errors": [
+  "steelbook.com: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+ ],
  "releases": [
   {
    "id": "dlb-3487947",
