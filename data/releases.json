@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:14:58.485Z",
+ "updatedAt": "2026-12-20T12:33:05.109Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com",
@@ -8,8 +8,10 @@
   "dealabs.com",
   "hidefninja.com"
  ],
- "count": 1525,
- "errors": [],
+ "count": 1526,
+ "errors": [
+  "steelbook.com: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+ ],
  "releases": [
   {
    "id": "pro-104302",
@@ -35769,6 +35771,28 @@
    "lastUpdate": "25,50 euros",
    "published": "2022-12-05T15:07:55.000Z",
    "firstSeen": "2026-12-04T22:02:38.009Z"
+  },
+  {
+   "id": "pro-73514",
+   "source": "steelbookpro.fr",
+   "title": "Clerks III",
+   "fullTitle": "Clerks III : un steelbook 4K US",
+   "url": "https://steelbookpro.fr/2022/09/28/clerks-iii-steelbook-4k-us/",
+   "image": "https://steelbookpro.fr/wp-content/uploads/2022/09/Clerks-II-steelbook-4K.jpeg",
+   "releaseDate": "2027-01-19",
+   "datePrecision": "day",
+   "releaseText": "19 janvier 2027 – 06 décembre 2022 (1ère sortie du III)",
+   "publisher": "LionsGate",
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": "Clerk II",
+   "published": "2022-09-28T18:23:02.000Z",
+   "firstSeen": "2026-12-20T12:32:55.091Z",
+   "bumpedAt": "2026-12-20T12:32:55.091Z"
   },
   {
    "id": "pro-69072",
