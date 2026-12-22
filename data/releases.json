@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T14:17:54.593Z",
+ "updatedAt": "2026-12-22T23:15:30.973Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com",
@@ -34,6 +34,32 @@
    "bumpedAt": "2026-12-22T14:17:32.067Z"
   },
   {
+   "id": "cbp-319709",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "Star Trek Strange New Worlds S4",
+   "fullTitle": "Star Trek Strange New Worlds S4 Steelbook 4K",
+   "url": "https://www.chocobonplan.com/bons-plans/precommandes-jeux-video-reserver-au-meilleur-prix/precommandes-blu-ray-4k/star-trek-strange-new-worlds-s4-steelbook-4k",
+   "image": "https://cdn.chocobonplan.com/medias/138035/star-trek-strange-new-worlds-s4-steelbook-4k-visuel-produit_20261221180322.png",
+   "price": "46,39 €",
+   "oldPrice": "54,99 €",
+   "merchant": "Amazon",
+   "preorder": true,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-22T12:00:00.000Z",
+   "firstSeen": "2026-12-22T00:45:53.380Z",
+   "bumpedAt": "2026-12-22T12:00:00.000Z"
+  },
+  {
    "id": "cbp-311124",
    "source": "chocobonplan.com",
    "type": "deal",
@@ -55,9 +81,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-22T12:00:00.000Z",
+   "published": "2026-12-22T11:59:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-22T12:00:00.000Z"
+   "bumpedAt": "2026-12-22T11:59:00.000Z"
   },
   {
    "id": "cbp-319689",
@@ -81,9 +107,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-22T11:59:00.000Z",
+   "published": "2026-12-22T11:58:00.000Z",
    "firstSeen": "2026-12-18T22:08:47.836Z",
-   "bumpedAt": "2026-12-22T11:59:00.000Z"
+   "bumpedAt": "2026-12-22T11:58:00.000Z"
   },
   {
    "id": "br-39493",
@@ -130,32 +156,6 @@
    "published": "2026-12-21T17:13:44.000Z",
    "firstSeen": "2026-12-22T00:45:53.380Z",
    "bumpedAt": "2026-12-22T00:45:52.380Z"
-  },
-  {
-   "id": "cbp-319709",
-   "source": "chocobonplan.com",
-   "type": "deal",
-   "title": "Star Trek Strange New Worlds S4",
-   "fullTitle": "Star Trek Strange New Worlds S4 Steelbook 4K",
-   "url": "https://www.chocobonplan.com/bons-plans/precommandes-jeux-video-reserver-au-meilleur-prix/precommandes-blu-ray-4k/star-trek-strange-new-worlds-s4-steelbook-4k",
-   "image": "https://cdn.chocobonplan.com/medias/138035/star-trek-strange-new-worlds-s4-steelbook-4k-visuel-produit_20261221180322.png",
-   "price": "54,99 €",
-   "oldPrice": null,
-   "merchant": "E.Leclerc",
-   "preorder": true,
-   "releaseDate": null,
-   "datePrecision": null,
-   "releaseText": null,
-   "publisher": null,
-   "country": "France",
-   "kind": "Film / Série",
-   "format": "4K UHD",
-   "finish": null,
-   "category": "Bon plan",
-   "lastUpdate": null,
-   "published": "2026-12-21T11:58:00.000Z",
-   "firstSeen": "2026-12-22T00:45:53.380Z",
-   "bumpedAt": "2026-12-21T11:58:00.000Z"
   },
   {
    "id": "cbp-319291",
