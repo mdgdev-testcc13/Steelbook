@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T00:46:12.298Z",
+ "updatedAt": "2026-12-22T14:17:54.593Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com",
@@ -8,9 +8,107 @@
   "dealabs.com",
   "hidefninja.com"
  ],
- "count": 1528,
+ "count": 1530,
  "errors": [],
  "releases": [
+  {
+   "id": "pro-104355",
+   "source": "steelbookpro.fr",
+   "title": "Austin Power Trilogie",
+   "fullTitle": "Austin Power Trilogie : un coffret métal 3 steelbooks 4K [US]",
+   "url": "https://steelbookpro.fr/2026/12/22/austin-power-trilogie-coffret-metal-3-steelbooks-4k/",
+   "image": "https://steelbookpro.fr/wp-content/uploads/2026/12/Austin-Power-coffret-steelbooks-4K.png",
+   "releaseDate": "2027-01-01",
+   "datePrecision": "year",
+   "releaseText": "2027",
+   "publisher": "Warner",
+   "price": null,
+   "country": "États-Unis",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "published": "2026-12-22T12:57:57.000Z",
+   "firstSeen": "2026-12-22T14:17:32.067Z",
+   "bumpedAt": "2026-12-22T14:17:32.067Z"
+  },
+  {
+   "id": "cbp-311124",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "Danger immédiat",
+   "fullTitle": "Danger immédiat 4K Steelbook",
+   "url": "https://www.chocobonplan.com/bons-plans/blu-ray-4k-pas-cher-en-promo-qualite/films-4k/danger-immediat-4k-steelbook",
+   "image": "https://cdn.chocobonplan.com/medias/117144/danger-immediat-4k-steelbook-visuel-produit_20260602101418.png",
+   "price": "25,51 €",
+   "oldPrice": "29,99 €",
+   "merchant": "Amazon",
+   "preorder": false,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-22T12:00:00.000Z",
+   "firstSeen": "2026-12-11T08:21:59.369Z",
+   "bumpedAt": "2026-12-22T12:00:00.000Z"
+  },
+  {
+   "id": "cbp-319689",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "Troie Collector",
+   "fullTitle": "Troie 4K Steelbook Collector",
+   "url": "https://www.chocobonplan.com/bons-plans/precommandes-jeux-video-reserver-au-meilleur-prix/precommandes-blu-ray-4k/troie-4k-steelbook-collector",
+   "image": "https://cdn.chocobonplan.com/medias/137873/troie-4k-steelbook-collector-visuel-produit_20261218195225.png",
+   "price": "39,99 €",
+   "oldPrice": null,
+   "merchant": "Fnac",
+   "preorder": true,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-22T11:59:00.000Z",
+   "firstSeen": "2026-12-18T22:08:47.836Z",
+   "bumpedAt": "2026-12-22T11:59:00.000Z"
+  },
+  {
+   "id": "br-39493",
+   "source": "blu-ray.com",
+   "type": "news",
+   "title": "Hustlers",
+   "fullTitle": "Hustlers 4K Blu-ray SteelBook",
+   "url": "https://www.blu-ray.com/news/?id=39493",
+   "image": null,
+   "releaseDate": "2027-03-02",
+   "datePrecision": "day",
+   "releaseText": null,
+   "publisher": null,
+   "price": null,
+   "country": null,
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "News",
+   "lastUpdate": null,
+   "summary": "Lionsgate Home Entertainment is preparing a 4K Blu-ray/Blu-ray SteelBook Edition of Lorene Scafaria's Hustlers (2019), starring Constance Wu, Jennifer Lopez, Julia Stiles, Keke Palmer, and Lili Reinhart. The release will",
+   "published": "2026-12-22T01:53:28.000Z",
+   "firstSeen": "2026-12-22T14:17:32.067Z",
+   "bumpedAt": "2026-12-22T01:53:28.000Z"
+  },
   {
    "id": "pro-104335",
    "source": "steelbookpro.fr",
@@ -34,32 +132,6 @@
    "bumpedAt": "2026-12-22T00:45:52.380Z"
   },
   {
-   "id": "cbp-319689",
-   "source": "chocobonplan.com",
-   "type": "deal",
-   "title": "Troie Collector",
-   "fullTitle": "Troie 4K Steelbook Collector",
-   "url": "https://www.chocobonplan.com/bons-plans/precommandes-jeux-video-reserver-au-meilleur-prix/precommandes-blu-ray-4k/troie-4k-steelbook-collector",
-   "image": "https://cdn.chocobonplan.com/medias/137873/troie-4k-steelbook-collector-visuel-produit_20261218195225.png",
-   "price": "39,99 €",
-   "oldPrice": null,
-   "merchant": "E.Leclerc",
-   "preorder": true,
-   "releaseDate": null,
-   "datePrecision": null,
-   "releaseText": null,
-   "publisher": null,
-   "country": "France",
-   "kind": "Film / Série",
-   "format": "4K UHD",
-   "finish": null,
-   "category": "Bon plan",
-   "lastUpdate": null,
-   "published": "2026-12-21T12:00:00.000Z",
-   "firstSeen": "2026-12-18T22:08:47.836Z",
-   "bumpedAt": "2026-12-21T12:00:00.000Z"
-  },
-  {
    "id": "cbp-319709",
    "source": "chocobonplan.com",
    "type": "deal",
@@ -81,9 +153,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-21T11:59:00.000Z",
+   "published": "2026-12-21T11:58:00.000Z",
    "firstSeen": "2026-12-22T00:45:53.380Z",
-   "bumpedAt": "2026-12-21T11:59:00.000Z"
+   "bumpedAt": "2026-12-21T11:58:00.000Z"
   },
   {
    "id": "cbp-319291",
@@ -107,9 +179,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-21T11:58:00.000Z",
+   "published": "2026-12-21T11:57:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-21T11:58:00.000Z"
+   "bumpedAt": "2026-12-21T11:57:00.000Z"
   },
   {
    "id": "cbp-319313",
@@ -133,9 +205,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-21T11:57:00.000Z",
+   "published": "2026-12-21T11:56:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-21T11:57:00.000Z"
+   "bumpedAt": "2026-12-21T11:56:00.000Z"
   },
   {
    "id": "cbp-318669",
@@ -159,9 +231,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-21T11:56:00.000Z",
+   "published": "2026-12-21T11:55:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-21T11:56:00.000Z"
+   "bumpedAt": "2026-12-21T11:55:00.000Z"
   },
   {
    "id": "cbp-311121",
@@ -185,9 +257,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-21T11:55:00.000Z",
+   "published": "2026-12-21T11:54:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-21T11:55:00.000Z"
+   "bumpedAt": "2026-12-21T11:54:00.000Z"
   },
   {
    "id": "cbp-309898",
@@ -211,9 +283,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-21T11:54:00.000Z",
+   "published": "2026-12-21T11:53:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-21T11:54:00.000Z"
+   "bumpedAt": "2026-12-21T11:53:00.000Z"
   },
   {
    "id": "cbp-300846",
@@ -237,9 +309,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-20T11:53:00.000Z",
+   "published": "2026-12-20T11:52:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-20T11:53:00.000Z"
+   "bumpedAt": "2026-12-20T11:52:00.000Z"
   },
   {
    "id": "pro-104302",
@@ -285,9 +357,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-19T11:52:00.000Z",
+   "published": "2026-12-19T11:51:00.000Z",
    "firstSeen": "2026-12-19T21:27:12.343Z",
-   "bumpedAt": "2026-12-19T11:52:00.000Z"
+   "bumpedAt": "2026-12-19T11:51:00.000Z"
   },
   {
    "id": "cbp-318934",
@@ -311,9 +383,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-19T11:51:00.000Z",
+   "published": "2026-12-19T11:50:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-19T11:51:00.000Z"
+   "bumpedAt": "2026-12-19T11:50:00.000Z"
   },
   {
    "id": "cbp-318394",
@@ -337,9 +409,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-19T11:50:00.000Z",
+   "published": "2026-12-19T11:49:00.000Z",
    "firstSeen": "2026-12-19T05:24:58.434Z",
-   "bumpedAt": "2026-12-19T11:50:00.000Z"
+   "bumpedAt": "2026-12-19T11:49:00.000Z"
   },
   {
    "id": "pro-104289",
@@ -358,10 +430,10 @@
    "format": "4K UHD",
    "finish": null,
    "category": "News",
-   "lastUpdate": null,
+   "lastUpdate": "précos fnac et autres",
    "published": "2026-12-18T19:34:32.000Z",
    "firstSeen": "2026-12-18T22:08:47.836Z",
-   "bumpedAt": "2026-12-18T22:08:47.836Z"
+   "bumpedAt": "2026-12-22T14:17:31.067Z"
   },
   {
    "id": "cbp-318869",
@@ -385,9 +457,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-18T11:49:00.000Z",
+   "published": "2026-12-18T11:48:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-18T11:49:00.000Z"
+   "bumpedAt": "2026-12-18T11:48:00.000Z"
   },
   {
    "id": "cbp-319615",
@@ -411,9 +483,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-18T11:48:00.000Z",
+   "published": "2026-12-18T11:47:00.000Z",
    "firstSeen": "2026-12-16T21:11:59.963Z",
-   "bumpedAt": "2026-12-18T11:48:00.000Z"
+   "bumpedAt": "2026-12-18T11:47:00.000Z"
   },
   {
    "id": "cbp-319612",
@@ -437,9 +509,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-18T11:47:00.000Z",
+   "published": "2026-12-18T11:46:00.000Z",
    "firstSeen": "2026-12-16T21:11:59.963Z",
-   "bumpedAt": "2026-12-18T11:47:00.000Z"
+   "bumpedAt": "2026-12-18T11:46:00.000Z"
   },
   {
    "id": "dlb-3487947",
@@ -515,9 +587,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-16T11:46:00.000Z",
+   "published": "2026-12-16T11:45:00.000Z",
    "firstSeen": "2026-12-17T06:03:21.167Z",
-   "bumpedAt": "2026-12-16T11:46:00.000Z"
+   "bumpedAt": "2026-12-16T11:45:00.000Z"
   },
   {
    "id": "cbp-318393",
@@ -541,9 +613,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-16T11:45:00.000Z",
+   "published": "2026-12-16T11:44:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-16T11:45:00.000Z"
+   "bumpedAt": "2026-12-16T11:44:00.000Z"
   },
   {
    "id": "cbp-318868",
@@ -567,9 +639,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-16T11:44:00.000Z",
+   "published": "2026-12-16T11:43:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-16T11:44:00.000Z"
+   "bumpedAt": "2026-12-16T11:43:00.000Z"
   },
   {
    "id": "cbp-319611",
@@ -593,9 +665,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-16T11:43:00.000Z",
+   "published": "2026-12-16T11:42:00.000Z",
    "firstSeen": "2026-12-16T21:11:59.963Z",
-   "bumpedAt": "2026-12-16T11:43:00.000Z"
+   "bumpedAt": "2026-12-16T11:42:00.000Z"
   },
   {
    "id": "cbp-318171",
@@ -619,9 +691,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-16T11:42:00.000Z",
+   "published": "2026-12-16T11:41:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-16T11:42:00.000Z"
+   "bumpedAt": "2026-12-16T11:41:00.000Z"
   },
   {
    "id": "cbp-319387",
@@ -645,9 +717,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-16T11:41:00.000Z",
+   "published": "2026-12-16T11:40:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-16T11:41:00.000Z"
+   "bumpedAt": "2026-12-16T11:40:00.000Z"
   },
   {
    "id": "br-39468",
@@ -717,9 +789,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-15T11:40:00.000Z",
+   "published": "2026-12-15T11:39:00.000Z",
    "firstSeen": "2026-12-12T09:43:37.884Z",
-   "bumpedAt": "2026-12-15T11:40:00.000Z"
+   "bumpedAt": "2026-12-15T11:39:00.000Z"
   },
   {
    "id": "cbp-319555",
@@ -743,9 +815,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-15T11:39:00.000Z",
+   "published": "2026-12-15T11:38:00.000Z",
    "firstSeen": "2026-12-12T09:43:37.884Z",
-   "bumpedAt": "2026-12-15T11:39:00.000Z"
+   "bumpedAt": "2026-12-15T11:38:00.000Z"
   },
   {
    "id": "cbp-318792",
@@ -769,9 +841,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-15T11:38:00.000Z",
+   "published": "2026-12-15T11:37:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-15T11:38:00.000Z"
+   "bumpedAt": "2026-12-15T11:37:00.000Z"
   },
   {
    "id": "br-39466",
@@ -843,9 +915,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-14T11:37:00.000Z",
+   "published": "2026-12-14T11:36:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-14T11:37:00.000Z"
+   "bumpedAt": "2026-12-14T11:36:00.000Z"
   },
   {
    "id": "cbp-298836",
@@ -869,9 +941,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-14T11:36:00.000Z",
+   "published": "2026-12-14T11:35:00.000Z",
    "firstSeen": "2026-12-14T14:26:00.724Z",
-   "bumpedAt": "2026-12-14T11:36:00.000Z"
+   "bumpedAt": "2026-12-14T11:35:00.000Z"
   },
   {
    "id": "pro-104206",
@@ -943,9 +1015,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-13T11:35:00.000Z",
+   "published": "2026-12-13T11:34:00.000Z",
    "firstSeen": "2026-12-13T21:53:13.346Z",
-   "bumpedAt": "2026-12-13T11:35:00.000Z"
+   "bumpedAt": "2026-12-13T11:34:00.000Z"
   },
   {
    "id": "cbp-319570",
@@ -969,9 +1041,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-13T11:34:00.000Z",
+   "published": "2026-12-13T11:33:00.000Z",
    "firstSeen": "2026-12-13T21:53:13.346Z",
-   "bumpedAt": "2026-12-13T11:34:00.000Z"
+   "bumpedAt": "2026-12-13T11:33:00.000Z"
   },
   {
    "id": "pro-104189",
@@ -1089,9 +1161,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-11T11:33:00.000Z",
+   "published": "2026-12-11T11:32:00.000Z",
    "firstSeen": "2026-12-12T09:43:37.884Z",
-   "bumpedAt": "2026-12-11T11:33:00.000Z"
+   "bumpedAt": "2026-12-11T11:32:00.000Z"
   },
   {
    "id": "cbp-319557",
@@ -1115,34 +1187,8 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-11T11:32:00.000Z",
-   "firstSeen": "2026-12-12T09:43:37.884Z",
-   "bumpedAt": "2026-12-11T11:32:00.000Z"
-  },
-  {
-   "id": "cbp-311124",
-   "source": "chocobonplan.com",
-   "type": "deal",
-   "title": "Danger immédiat",
-   "fullTitle": "Danger immédiat 4K Steelbook",
-   "url": "https://www.chocobonplan.com/bons-plans/blu-ray-4k-pas-cher-en-promo-qualite/films-4k/danger-immediat-4k-steelbook",
-   "image": "https://cdn.chocobonplan.com/medias/117144/danger-immediat-4k-steelbook-visuel-produit_20260602101418.png",
-   "price": "27,33 €",
-   "oldPrice": "29,99 €",
-   "merchant": "Amazon",
-   "preorder": false,
-   "releaseDate": null,
-   "datePrecision": null,
-   "releaseText": null,
-   "publisher": null,
-   "country": "France",
-   "kind": "Film / Série",
-   "format": "4K UHD",
-   "finish": null,
-   "category": "Bon plan",
-   "lastUpdate": null,
    "published": "2026-12-11T11:31:00.000Z",
-   "firstSeen": "2026-12-11T08:21:59.369Z",
+   "firstSeen": "2026-12-12T09:43:37.884Z",
    "bumpedAt": "2026-12-11T11:31:00.000Z"
   },
   {
