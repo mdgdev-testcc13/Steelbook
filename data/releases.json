@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T23:15:30.973Z",
+ "updatedAt": "2026-12-23T06:12:50.986Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com",
@@ -9,7 +9,10 @@
   "hidefninja.com"
  ],
  "count": 1530,
- "errors": [],
+ "errors": [
+  "steelbook.com: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+  "chocobonplan.com: 403 https://www.chocobonplan.com/bons-plans/c/steelbook-blu-ray-4k-pas-cher-en-promo-qualite"
+ ],
  "releases": [
   {
    "id": "pro-104355",
