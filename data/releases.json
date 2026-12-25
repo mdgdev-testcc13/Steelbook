@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T06:21:47.604Z",
+ "updatedAt": "2026-12-25T18:47:51.764Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com",
@@ -12,12 +12,64 @@
  "errors": [],
  "releases": [
   {
+   "id": "cbp-318393",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "Terminator 2026",
+   "fullTitle": "Terminator 4K Steelbook 2026",
+   "url": "https://www.chocobonplan.com/bons-plans/precommandes-jeux-video-reserver-au-meilleur-prix/precommandes-blu-ray-4k/terminator-4k-steelbook-2026",
+   "image": "https://cdn.chocobonplan.com/medias/126243/terminator-4k-steelbook-2026-visuel-produit_20260827221518.png",
+   "price": "29,99 €",
+   "oldPrice": null,
+   "merchant": "Amazon",
+   "preorder": true,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-25T12:00:00.000Z",
+   "firstSeen": "2026-12-11T08:21:59.369Z",
+   "bumpedAt": "2026-12-25T12:00:00.000Z"
+  },
+  {
+   "id": "cbp-318669",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "Les Ailes de l'Enfer",
+   "fullTitle": "Les Ailes de l'Enfer 4K Steelbook",
+   "url": "https://www.chocobonplan.com/bons-plans/blu-ray-4k-pas-cher-en-promo-qualite/films-4k/les-ailes-de-lenfer-4k-steelbook",
+   "image": "https://cdn.chocobonplan.com/medias/129262/les-ailes-de-lenfer-4k-steelbook-visuel-produit_20260922181927.png",
+   "price": "29,99 €",
+   "oldPrice": null,
+   "merchant": "Amazon",
+   "preorder": false,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-25T11:59:00.000Z",
+   "firstSeen": "2026-12-11T08:21:59.369Z",
+   "bumpedAt": "2026-12-25T11:59:00.000Z"
+  },
+  {
    "id": "pro-104381",
    "source": "steelbookpro.fr",
    "title": "Jumanji Bienvenue dans notre monde",
    "fullTitle": "Jumanji Bienvenue dans notre monde : un steelbook 4K en France",
    "url": "https://steelbookpro.fr/2026/12/24/jumanji-bienvenue-dans-notre-monde-un-steelbook-4k-en-france/",
-   "image": "https://steelbookpro.fr/wp-content/uploads/2026/12/affiche-jumandji-Open-World.jpg",
+   "image": "https://steelbookpro.fr/wp-content/uploads/2026/12/Jumanji-Open-World-steelbook-4K.jpeg",
    "releaseDate": "2027-01-01",
    "datePrecision": "year",
    "releaseText": "2027",
@@ -28,10 +80,10 @@
    "format": "4K UHD",
    "finish": null,
    "category": "News",
-   "lastUpdate": null,
+   "lastUpdate": "un visuel",
    "published": "2026-12-24T14:16:54.000Z",
    "firstSeen": "2026-12-24T18:53:44.032Z",
-   "bumpedAt": "2026-12-24T18:53:44.032Z"
+   "bumpedAt": "2026-12-25T18:47:30.604Z"
   },
   {
    "id": "cbp-298836",
@@ -55,9 +107,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-24T12:00:00.000Z",
+   "published": "2026-12-24T11:58:00.000Z",
    "firstSeen": "2026-12-14T14:26:00.724Z",
-   "bumpedAt": "2026-12-24T12:00:00.000Z"
+   "bumpedAt": "2026-12-24T11:58:00.000Z"
   },
   {
    "id": "cbp-319745",
@@ -81,35 +133,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-24T11:59:00.000Z",
+   "published": "2026-12-24T11:57:00.000Z",
    "firstSeen": "2026-12-24T18:53:44.032Z",
-   "bumpedAt": "2026-12-24T11:59:00.000Z"
-  },
-  {
-   "id": "cbp-318393",
-   "source": "chocobonplan.com",
-   "type": "deal",
-   "title": "Terminator 2026",
-   "fullTitle": "Terminator 4K Steelbook 2026",
-   "url": "https://www.chocobonplan.com/bons-plans/precommandes-jeux-video-reserver-au-meilleur-prix/precommandes-blu-ray-4k/terminator-4k-steelbook-2026",
-   "image": "https://cdn.chocobonplan.com/medias/126243/terminator-4k-steelbook-2026-visuel-produit_20260827221518.png",
-   "price": "29,99 €",
-   "oldPrice": null,
-   "merchant": "Amazon",
-   "preorder": true,
-   "releaseDate": null,
-   "datePrecision": null,
-   "releaseText": null,
-   "publisher": null,
-   "country": "France",
-   "kind": "Film / Série",
-   "format": "4K UHD",
-   "finish": null,
-   "category": "Bon plan",
-   "lastUpdate": null,
-   "published": "2026-12-24T11:58:00.000Z",
-   "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-24T11:58:00.000Z"
+   "bumpedAt": "2026-12-24T11:57:00.000Z"
   },
   {
    "id": "pro-104366",
@@ -155,9 +181,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-23T11:57:00.000Z",
+   "published": "2026-12-23T11:56:00.000Z",
    "firstSeen": "2026-12-23T23:10:50.770Z",
-   "bumpedAt": "2026-12-23T11:57:00.000Z"
+   "bumpedAt": "2026-12-23T11:56:00.000Z"
   },
   {
    "id": "cbp-300846",
@@ -181,9 +207,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-23T11:56:00.000Z",
+   "published": "2026-12-23T11:55:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-23T11:56:00.000Z"
+   "bumpedAt": "2026-12-23T11:55:00.000Z"
   },
   {
    "id": "cbp-319556",
@@ -207,9 +233,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-23T11:55:00.000Z",
+   "published": "2026-12-23T11:54:00.000Z",
    "firstSeen": "2026-12-12T09:43:37.884Z",
-   "bumpedAt": "2026-12-23T11:55:00.000Z"
+   "bumpedAt": "2026-12-23T11:54:00.000Z"
   },
   {
    "id": "cbp-319557",
@@ -233,9 +259,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-23T11:54:00.000Z",
+   "published": "2026-12-23T11:53:00.000Z",
    "firstSeen": "2026-12-12T09:43:37.884Z",
-   "bumpedAt": "2026-12-23T11:54:00.000Z"
+   "bumpedAt": "2026-12-23T11:53:00.000Z"
   },
   {
    "id": "pro-104355",
@@ -281,9 +307,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-22T11:53:00.000Z",
+   "published": "2026-12-22T11:52:00.000Z",
    "firstSeen": "2026-12-22T00:45:53.380Z",
-   "bumpedAt": "2026-12-22T11:53:00.000Z"
+   "bumpedAt": "2026-12-22T11:52:00.000Z"
   },
   {
    "id": "cbp-311124",
@@ -307,9 +333,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-22T11:52:00.000Z",
+   "published": "2026-12-22T11:51:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-22T11:52:00.000Z"
+   "bumpedAt": "2026-12-22T11:51:00.000Z"
   },
   {
    "id": "cbp-319689",
@@ -333,9 +359,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-22T11:51:00.000Z",
+   "published": "2026-12-22T11:50:00.000Z",
    "firstSeen": "2026-12-18T22:08:47.836Z",
-   "bumpedAt": "2026-12-22T11:51:00.000Z"
+   "bumpedAt": "2026-12-22T11:50:00.000Z"
   },
   {
    "id": "br-39493",
@@ -367,7 +393,7 @@
    "title": "Concours de Noël",
    "fullTitle": "Concours de Noël : deux steelbooks à gagner",
    "url": "https://steelbookpro.fr/2026/12/21/concours-de-noel-deux-steelbooks-a-gagner-5/",
-   "image": "https://steelbookpro.fr/wp-content/uploads/2018/12/noel_c10.png",
+   "image": "https://steelbookpro.fr/wp-content/uploads/2026/12/1f44d.png",
    "releaseDate": null,
    "datePrecision": null,
    "releaseText": null,
@@ -375,13 +401,13 @@
    "price": null,
    "country": null,
    "kind": "Film / Série",
-   "format": null,
+   "format": "4K UHD",
    "finish": null,
    "category": "Concours",
-   "lastUpdate": null,
+   "lastUpdate": "résultats",
    "published": "2026-12-21T17:13:44.000Z",
    "firstSeen": "2026-12-22T00:45:53.380Z",
-   "bumpedAt": "2026-12-22T00:45:52.380Z"
+   "bumpedAt": "2026-12-25T18:47:31.604Z"
   },
   {
    "id": "cbp-319291",
@@ -405,9 +431,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-21T11:50:00.000Z",
+   "published": "2026-12-21T11:49:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-21T11:50:00.000Z"
+   "bumpedAt": "2026-12-21T11:49:00.000Z"
   },
   {
    "id": "cbp-319313",
@@ -421,32 +447,6 @@
    "oldPrice": null,
    "merchant": "Amazon",
    "preorder": true,
-   "releaseDate": null,
-   "datePrecision": null,
-   "releaseText": null,
-   "publisher": null,
-   "country": "France",
-   "kind": "Film / Série",
-   "format": "4K UHD",
-   "finish": null,
-   "category": "Bon plan",
-   "lastUpdate": null,
-   "published": "2026-12-21T11:49:00.000Z",
-   "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-21T11:49:00.000Z"
-  },
-  {
-   "id": "cbp-318669",
-   "source": "chocobonplan.com",
-   "type": "deal",
-   "title": "Les Ailes de l'Enfer",
-   "fullTitle": "Les Ailes de l'Enfer 4K Steelbook",
-   "url": "https://www.chocobonplan.com/bons-plans/blu-ray-4k-pas-cher-en-promo-qualite/films-4k/les-ailes-de-lenfer-4k-steelbook",
-   "image": "https://cdn.chocobonplan.com/medias/129262/les-ailes-de-lenfer-4k-steelbook-visuel-produit_20260922181927.png",
-   "price": "29,99 €",
-   "oldPrice": null,
-   "merchant": "Amazon",
-   "preorder": false,
    "releaseDate": null,
    "datePrecision": null,
    "releaseText": null,
