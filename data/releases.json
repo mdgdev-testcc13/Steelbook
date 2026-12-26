@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T06:08:48.247Z",
+ "updatedAt": "2026-12-26T13:23:23.149Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com",
@@ -8,9 +8,63 @@
   "dealabs.com",
   "hidefninja.com"
  ],
- "count": 1535,
- "errors": [],
+ "count": 1537,
+ "errors": [
+  "steelbook.com: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+ ],
  "releases": [
+  {
+   "id": "dlb-3493224",
+   "source": "dealabs.com",
+   "type": "deal",
+   "title": "Blu ray - Le tombeau des lucioles",
+   "fullTitle": "Steelbook Blu ray - Le tombeau des lucioles",
+   "url": "https://www.dealabs.com/bons-plans/blu-ray-le-tombeau-des-lucioles-steelbook-3493224",
+   "image": "https://static-pepper.dealabs.com/threads/raw/eq1aU/3493224_1/re/768x768/qt/60/3493224_1.jpg",
+   "price": "26,55 €",
+   "oldPrice": null,
+   "merchant": "Anime-Store",
+   "preorder": false,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": null,
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-26T10:04:39.000Z",
+   "firstSeen": "2026-12-26T13:23:12.992Z",
+   "bumpedAt": "2026-12-26T10:04:39.000Z"
+  },
+  {
+   "id": "dlb-3493195",
+   "source": "dealabs.com",
+   "type": "deal",
+   "title": "Le Tombeau des Lucioles",
+   "fullTitle": "Blu-ray + DVD : Le Tombeau des Lucioles - Édition Steelbook",
+   "url": "https://www.dealabs.com/bons-plans/blu-ray-dvd-le-tombeau-des-lucioles-edition-steelbook-3493195",
+   "image": "https://static-pepper.dealabs.com/threads/raw/4rUlm/3493195_1/re/768x768/qt/60/3493195_1.jpg",
+   "price": "29,99 €",
+   "oldPrice": null,
+   "merchant": "Fnac",
+   "preorder": false,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "Blu-ray",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-26T09:11:41.000Z",
+   "firstSeen": "2026-12-26T13:23:12.992Z",
+   "bumpedAt": "2026-12-26T09:11:41.000Z"
+  },
   {
    "id": "dlb-3493085",
    "source": "dealabs.com",
@@ -7098,10 +7152,10 @@
    "format": "4K UHD",
    "finish": null,
    "category": "News",
-   "lastUpdate": "retour fnac saison 3",
+   "lastUpdate": "Leclerc saison 1 et 2",
    "published": "2026-07-21T19:00:48.000Z",
    "firstSeen": "2026-12-04T22:02:38.008Z",
-   "bumpedAt": "2026-12-23T13:59:22.466Z"
+   "bumpedAt": "2026-12-26T13:23:12.992Z"
   },
   {
    "id": "hdn-142701",
