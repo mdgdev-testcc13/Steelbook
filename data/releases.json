@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T21:59:54.819Z",
+ "updatedAt": "2026-12-27T05:57:11.683Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com",
@@ -8,9 +8,35 @@
   "dealabs.com",
   "hidefninja.com"
  ],
- "count": 1537,
+ "count": 1538,
  "errors": [],
  "releases": [
+  {
+   "id": "dlb-3493527",
+   "source": "dealabs.com",
+   "type": "deal",
+   "title": "John Wick - Édition Collector Limitée",
+   "fullTitle": "Blu-Ray 4K - John Wick - Édition Collector Limitée SteelBook",
+   "url": "https://www.dealabs.com/bons-plans/blu-ray-4k-blu-ray-john-wick-edition-collector-limitee-steelbook-3493527",
+   "image": "https://static-pepper.dealabs.com/threads/raw/XtO2U/3493527_1/re/768x768/qt/60/3493527_1.jpg",
+   "price": "16,99 €",
+   "oldPrice": null,
+   "merchant": "Fnac",
+   "preorder": false,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-26T23:09:42.000Z",
+   "firstSeen": "2026-12-27T05:56:55.462Z",
+   "bumpedAt": "2026-12-26T23:09:42.000Z"
+  },
   {
    "id": "dlb-3493224",
    "source": "dealabs.com",
