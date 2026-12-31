@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T23:38:35.349Z",
+ "updatedAt": "2026-12-31T06:43:16.657Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com",
@@ -9,8 +9,114 @@
   "hidefninja.com"
  ],
  "count": 1546,
- "errors": [],
+ "errors": [
+  "steelbook.com: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+ ],
  "releases": [
+  {
+   "id": "cbp-319313",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "La Malédiction de la Dame Blanche",
+   "fullTitle": "La Malédiction de la Dame Blanche Blu Ray 4K Steelbook",
+   "url": "https://www.chocobonplan.com/bons-plans/precommandes-jeux-video-reserver-au-meilleur-prix/precommandes-blu-ray-4k/la-malediction-de-la-dame-blanche-blu-ray-4k-steelbook",
+   "image": "https://cdn.chocobonplan.com/medias/138031/La-Malédiction-de-la-Dame-Blanche-Blu-Ray-4K-Steelbook-provisoire-us-produit.png",
+   "price": "29,99 €",
+   "oldPrice": "34,99 €",
+   "merchant": "Cultura",
+   "preorder": true,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-31T12:00:00.000Z",
+   "firstSeen": "2026-12-11T08:21:59.369Z",
+   "bumpedAt": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "cbp-318843",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "Mystic River",
+   "fullTitle": "Mystic River Blu Ray 4K Steelbook",
+   "url": "https://www.chocobonplan.com/bons-plans/precommandes-jeux-video-reserver-au-meilleur-prix/precommandes-blu-ray-4k/mystic-river-blu-ray-4k-steelbook",
+   "image": "https://cdn.chocobonplan.com/medias/136457/mystic-river-blu-ray-4k-steelbook-visuel-produit_20261210103528.png",
+   "price": "29,99 €",
+   "oldPrice": "34,99 €",
+   "merchant": "Cultura",
+   "preorder": true,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-31T11:59:00.000Z",
+   "firstSeen": "2026-12-11T08:21:59.369Z",
+   "bumpedAt": "2026-12-31T11:59:00.000Z"
+  },
+  {
+   "id": "cbp-317332",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "Sweeney Todd",
+   "fullTitle": "Sweeney Todd 4K Steelbook",
+   "url": "https://www.chocobonplan.com/bons-plans/precommandes-jeux-video-reserver-au-meilleur-prix/precommandes-blu-ray-4k/sweeney-todd-4k-steelbook",
+   "image": "https://cdn.chocobonplan.com/medias/135403/sweeney-todd-4k-steelbook-visuel-produit_20261201195250.png",
+   "price": "29,99 €",
+   "oldPrice": null,
+   "merchant": "Cultura",
+   "preorder": true,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-31T11:58:00.000Z",
+   "firstSeen": "2026-12-11T08:21:59.369Z",
+   "bumpedAt": "2026-12-31T11:58:00.000Z"
+  },
+  {
+   "id": "cbp-309795",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "South Park Bigger Longer & Uncut",
+   "fullTitle": "South Park Bigger Longer & Uncut 4K Steelbook",
+   "url": "https://www.chocobonplan.com/bons-plans/blu-ray-4k-pas-cher-en-promo-qualite/animation-4k/south-park-bigger-longer-uncut-4k-steelbook",
+   "image": "https://cdn.chocobonplan.com/medias/115683/south-park-bigger-longer-uncut-4k-steelbook-visuel-produit_20260518203016.png",
+   "price": "29,99 €",
+   "oldPrice": null,
+   "merchant": "Cultura",
+   "preorder": true,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2026-12-31T11:57:00.000Z",
+   "firstSeen": "2026-12-11T08:21:59.369Z",
+   "bumpedAt": "2026-12-31T11:57:00.000Z"
+  },
   {
    "id": "pro-104460",
    "source": "steelbookpro.fr",
@@ -55,9 +161,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-30T12:00:00.000Z",
+   "published": "2026-12-30T11:56:00.000Z",
    "firstSeen": "2026-12-16T21:11:59.963Z",
-   "bumpedAt": "2026-12-30T12:00:00.000Z"
+   "bumpedAt": "2026-12-30T11:56:00.000Z"
   },
   {
    "id": "cbp-319612",
@@ -81,9 +187,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-30T11:59:00.000Z",
+   "published": "2026-12-30T11:55:00.000Z",
    "firstSeen": "2026-12-16T21:11:59.963Z",
-   "bumpedAt": "2026-12-30T11:59:00.000Z"
+   "bumpedAt": "2026-12-30T11:55:00.000Z"
   },
   {
    "id": "cbp-318393",
@@ -107,9 +213,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-30T11:58:00.000Z",
+   "published": "2026-12-30T11:54:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-30T11:58:00.000Z"
+   "bumpedAt": "2026-12-30T11:54:00.000Z"
   },
   {
    "id": "dlb-3495435",
@@ -185,9 +291,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-29T11:57:00.000Z",
+   "published": "2026-12-29T11:53:00.000Z",
    "firstSeen": "2026-12-11T15:20:22.640Z",
-   "bumpedAt": "2026-12-29T11:57:00.000Z"
+   "bumpedAt": "2026-12-29T11:53:00.000Z"
   },
   {
    "id": "cbp-319745",
@@ -211,9 +317,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-29T11:56:00.000Z",
+   "published": "2026-12-29T11:52:00.000Z",
    "firstSeen": "2026-12-24T18:53:44.032Z",
-   "bumpedAt": "2026-12-29T11:56:00.000Z"
+   "bumpedAt": "2026-12-29T11:52:00.000Z"
   },
   {
    "id": "cbp-292099",
@@ -237,9 +343,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-29T11:55:00.000Z",
+   "published": "2026-12-29T11:51:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-29T11:55:00.000Z"
+   "bumpedAt": "2026-12-29T11:51:00.000Z"
   },
   {
    "id": "pro-104444",
@@ -363,9 +469,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-28T11:54:00.000Z",
+   "published": "2026-12-28T11:50:00.000Z",
    "firstSeen": "2026-12-17T06:03:21.167Z",
-   "bumpedAt": "2026-12-28T11:54:00.000Z"
+   "bumpedAt": "2026-12-28T11:50:00.000Z"
   },
   {
    "id": "cbp-296169",
@@ -389,9 +495,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-28T11:53:00.000Z",
+   "published": "2026-12-28T11:49:00.000Z",
    "firstSeen": "2026-12-19T21:27:12.343Z",
-   "bumpedAt": "2026-12-28T11:53:00.000Z"
+   "bumpedAt": "2026-12-28T11:49:00.000Z"
   },
   {
    "id": "pro-104432",
@@ -437,9 +543,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-27T11:52:00.000Z",
+   "published": "2026-12-27T11:48:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-27T11:52:00.000Z"
+   "bumpedAt": "2026-12-27T11:48:00.000Z"
   },
   {
    "id": "dlb-3493527",
@@ -567,9 +673,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-25T11:51:00.000Z",
+   "published": "2026-12-25T11:47:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-25T11:51:00.000Z"
+   "bumpedAt": "2026-12-25T11:47:00.000Z"
   },
   {
    "id": "pro-104381",
@@ -615,9 +721,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-24T11:50:00.000Z",
+   "published": "2026-12-24T11:46:00.000Z",
    "firstSeen": "2026-12-14T14:26:00.724Z",
-   "bumpedAt": "2026-12-24T11:50:00.000Z"
+   "bumpedAt": "2026-12-24T11:46:00.000Z"
   },
   {
    "id": "pro-104366",
@@ -663,9 +769,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-23T11:49:00.000Z",
+   "published": "2026-12-23T11:45:00.000Z",
    "firstSeen": "2026-12-23T23:10:50.770Z",
-   "bumpedAt": "2026-12-23T11:49:00.000Z"
+   "bumpedAt": "2026-12-23T11:45:00.000Z"
   },
   {
    "id": "cbp-300846",
@@ -689,9 +795,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-23T11:48:00.000Z",
+   "published": "2026-12-23T11:44:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-23T11:48:00.000Z"
+   "bumpedAt": "2026-12-23T11:44:00.000Z"
   },
   {
    "id": "cbp-319556",
@@ -715,9 +821,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-23T11:47:00.000Z",
+   "published": "2026-12-23T11:43:00.000Z",
    "firstSeen": "2026-12-12T09:43:37.884Z",
-   "bumpedAt": "2026-12-23T11:47:00.000Z"
+   "bumpedAt": "2026-12-23T11:43:00.000Z"
   },
   {
    "id": "cbp-319557",
@@ -741,9 +847,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-23T11:46:00.000Z",
+   "published": "2026-12-23T11:42:00.000Z",
    "firstSeen": "2026-12-12T09:43:37.884Z",
-   "bumpedAt": "2026-12-23T11:46:00.000Z"
+   "bumpedAt": "2026-12-23T11:42:00.000Z"
   },
   {
    "id": "pro-104355",
@@ -789,9 +895,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-22T11:45:00.000Z",
+   "published": "2026-12-22T11:41:00.000Z",
    "firstSeen": "2026-12-22T00:45:53.380Z",
-   "bumpedAt": "2026-12-22T11:45:00.000Z"
+   "bumpedAt": "2026-12-22T11:41:00.000Z"
   },
   {
    "id": "cbp-311124",
@@ -815,9 +921,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-22T11:44:00.000Z",
+   "published": "2026-12-22T11:40:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-22T11:44:00.000Z"
+   "bumpedAt": "2026-12-22T11:40:00.000Z"
   },
   {
    "id": "cbp-319689",
@@ -841,9 +947,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-22T11:43:00.000Z",
+   "published": "2026-12-22T11:39:00.000Z",
    "firstSeen": "2026-12-18T22:08:47.836Z",
-   "bumpedAt": "2026-12-22T11:43:00.000Z"
+   "bumpedAt": "2026-12-22T11:39:00.000Z"
   },
   {
    "id": "br-39493",
@@ -913,35 +1019,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-21T11:42:00.000Z",
+   "published": "2026-12-21T11:38:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-21T11:42:00.000Z"
-  },
-  {
-   "id": "cbp-319313",
-   "source": "chocobonplan.com",
-   "type": "deal",
-   "title": "La Malédiction de la Dame Blanche",
-   "fullTitle": "La Malédiction de la Dame Blanche Blu Ray 4K Steelbook",
-   "url": "https://www.chocobonplan.com/bons-plans/precommandes-jeux-video-reserver-au-meilleur-prix/precommandes-blu-ray-4k/la-malediction-de-la-dame-blanche-blu-ray-4k-steelbook",
-   "image": "https://cdn.chocobonplan.com/medias/138031/La-Malédiction-de-la-Dame-Blanche-Blu-Ray-4K-Steelbook-provisoire-us-produit.png",
-   "price": "34,99 €",
-   "oldPrice": null,
-   "merchant": "Amazon",
-   "preorder": true,
-   "releaseDate": null,
-   "datePrecision": null,
-   "releaseText": null,
-   "publisher": null,
-   "country": "France",
-   "kind": "Film / Série",
-   "format": "4K UHD",
-   "finish": null,
-   "category": "Bon plan",
-   "lastUpdate": null,
-   "published": "2026-12-21T11:41:00.000Z",
-   "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-21T11:41:00.000Z"
+   "bumpedAt": "2026-12-21T11:38:00.000Z"
   },
   {
    "id": "cbp-311121",
@@ -965,9 +1045,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-21T11:40:00.000Z",
+   "published": "2026-12-21T11:37:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-21T11:40:00.000Z"
+   "bumpedAt": "2026-12-21T11:37:00.000Z"
   },
   {
    "id": "cbp-309898",
@@ -991,9 +1071,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-21T11:39:00.000Z",
+   "published": "2026-12-21T11:36:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-21T11:39:00.000Z"
+   "bumpedAt": "2026-12-21T11:36:00.000Z"
   },
   {
    "id": "pro-104302",
@@ -1039,9 +1119,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-19T11:38:00.000Z",
+   "published": "2026-12-19T11:35:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-19T11:38:00.000Z"
+   "bumpedAt": "2026-12-19T11:35:00.000Z"
   },
   {
    "id": "cbp-318394",
@@ -1065,9 +1145,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-19T11:37:00.000Z",
+   "published": "2026-12-19T11:34:00.000Z",
    "firstSeen": "2026-12-19T05:24:58.434Z",
-   "bumpedAt": "2026-12-19T11:37:00.000Z"
+   "bumpedAt": "2026-12-19T11:34:00.000Z"
   },
   {
    "id": "pro-104289",
@@ -1099,9 +1179,9 @@
    "fullTitle": "Malfaisante Blu Ray 4K Steelbook",
    "url": "https://www.chocobonplan.com/bons-plans/precommandes-jeux-video-reserver-au-meilleur-prix/precommandes-blu-ray-4k/malfaisante-blu-ray-4k-steelbook",
    "image": "https://cdn.chocobonplan.com/medias/130744/malfaisante-blu-ray-4k-steelbook-visuel-produit_20261015102000.png",
-   "price": "34,99 €",
-   "oldPrice": null,
-   "merchant": "Amazon",
+   "price": "29,99 €",
+   "oldPrice": "34,99 €",
+   "merchant": "Cultura",
    "preorder": true,
    "releaseDate": null,
    "datePrecision": null,
@@ -1113,9 +1193,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-18T11:36:00.000Z",
+   "published": "2026-12-18T11:33:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-18T11:36:00.000Z"
+   "bumpedAt": "2026-12-18T11:33:00.000Z"
   },
   {
    "id": "cbp-319615",
@@ -1139,9 +1219,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-18T11:35:00.000Z",
+   "published": "2026-12-18T11:32:00.000Z",
    "firstSeen": "2026-12-16T21:11:59.963Z",
-   "bumpedAt": "2026-12-18T11:35:00.000Z"
+   "bumpedAt": "2026-12-18T11:32:00.000Z"
   },
   {
    "id": "dlb-3487947",
@@ -1217,9 +1297,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-16T11:34:00.000Z",
+   "published": "2026-12-16T11:31:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-16T11:34:00.000Z"
+   "bumpedAt": "2026-12-16T11:31:00.000Z"
   },
   {
    "id": "cbp-318171",
@@ -1243,9 +1323,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-16T11:33:00.000Z",
+   "published": "2026-12-16T11:30:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-16T11:33:00.000Z"
+   "bumpedAt": "2026-12-16T11:30:00.000Z"
   },
   {
    "id": "cbp-319387",
@@ -1269,9 +1349,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-16T11:32:00.000Z",
+   "published": "2026-12-16T11:29:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-16T11:32:00.000Z"
+   "bumpedAt": "2026-12-16T11:29:00.000Z"
   },
   {
    "id": "br-39468",
@@ -1341,9 +1421,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-15T11:31:00.000Z",
+   "published": "2026-12-15T11:28:00.000Z",
    "firstSeen": "2026-12-12T09:43:37.884Z",
-   "bumpedAt": "2026-12-15T11:31:00.000Z"
+   "bumpedAt": "2026-12-15T11:28:00.000Z"
   },
   {
    "id": "cbp-319555",
@@ -1367,9 +1447,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-15T11:30:00.000Z",
+   "published": "2026-12-15T11:27:00.000Z",
    "firstSeen": "2026-12-12T09:43:37.884Z",
-   "bumpedAt": "2026-12-15T11:30:00.000Z"
+   "bumpedAt": "2026-12-15T11:27:00.000Z"
   },
   {
    "id": "cbp-318792",
@@ -1393,9 +1473,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-15T11:29:00.000Z",
+   "published": "2026-12-15T11:26:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-15T11:29:00.000Z"
+   "bumpedAt": "2026-12-15T11:26:00.000Z"
   },
   {
    "id": "br-39466",
@@ -1467,9 +1547,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-14T11:28:00.000Z",
+   "published": "2026-12-14T11:25:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-14T11:28:00.000Z"
+   "bumpedAt": "2026-12-14T11:25:00.000Z"
   },
   {
    "id": "pro-104206",
@@ -1541,9 +1621,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-13T11:27:00.000Z",
+   "published": "2026-12-13T11:24:00.000Z",
    "firstSeen": "2026-12-13T21:53:13.346Z",
-   "bumpedAt": "2026-12-13T11:27:00.000Z"
+   "bumpedAt": "2026-12-13T11:24:00.000Z"
   },
   {
    "id": "cbp-319570",
@@ -1567,9 +1647,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-13T11:26:00.000Z",
+   "published": "2026-12-13T11:23:00.000Z",
    "firstSeen": "2026-12-13T21:53:13.346Z",
-   "bumpedAt": "2026-12-13T11:26:00.000Z"
+   "bumpedAt": "2026-12-13T11:23:00.000Z"
   },
   {
    "id": "pro-104189",
@@ -1666,32 +1746,6 @@
    "bumpedAt": "2026-12-11T16:34:30.000Z"
   },
   {
-   "id": "cbp-318843",
-   "source": "chocobonplan.com",
-   "type": "deal",
-   "title": "Mystic River",
-   "fullTitle": "Mystic River Blu Ray 4K Steelbook",
-   "url": "https://www.chocobonplan.com/bons-plans/precommandes-jeux-video-reserver-au-meilleur-prix/precommandes-blu-ray-4k/mystic-river-blu-ray-4k-steelbook",
-   "image": "https://cdn.chocobonplan.com/medias/136457/mystic-river-blu-ray-4k-steelbook-visuel-produit_20261210103528.png",
-   "price": "34,99 €",
-   "oldPrice": null,
-   "merchant": "Amazon",
-   "preorder": true,
-   "releaseDate": null,
-   "datePrecision": null,
-   "releaseText": null,
-   "publisher": null,
-   "country": "France",
-   "kind": "Film / Série",
-   "format": "4K UHD",
-   "finish": null,
-   "category": "Bon plan",
-   "lastUpdate": null,
-   "published": "2026-12-10T11:25:00.000Z",
-   "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-10T11:25:00.000Z"
-  },
-  {
    "id": "pro-104152",
    "source": "steelbookpro.fr",
    "title": "Les Sept Mercenaires (1960)",
@@ -1779,9 +1833,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-09T11:24:00.000Z",
+   "published": "2026-12-09T11:22:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-09T11:24:00.000Z"
+   "bumpedAt": "2026-12-09T11:22:00.000Z"
   },
   {
    "id": "cbp-319450",
@@ -1805,9 +1859,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-08T11:23:00.000Z",
+   "published": "2026-12-08T11:21:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-08T11:23:00.000Z"
+   "bumpedAt": "2026-12-08T11:21:00.000Z"
   },
   {
    "id": "cbp-318942",
@@ -1831,9 +1885,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-08T11:22:00.000Z",
+   "published": "2026-12-08T11:20:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-08T11:22:00.000Z"
+   "bumpedAt": "2026-12-08T11:20:00.000Z"
   },
   {
    "id": "dlb-3481040",
@@ -2064,58 +2118,6 @@
    "published": "2026-12-05T11:20:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
    "bumpedAt": "2026-12-05T11:20:00.000Z"
-  },
-  {
-   "id": "cbp-317332",
-   "source": "chocobonplan.com",
-   "type": "deal",
-   "title": "Sweeney Todd",
-   "fullTitle": "Sweeney Todd 4K Steelbook",
-   "url": "https://www.chocobonplan.com/bons-plans/precommandes-jeux-video-reserver-au-meilleur-prix/precommandes-blu-ray-4k/sweeney-todd-4k-steelbook",
-   "image": "https://cdn.chocobonplan.com/medias/135403/sweeney-todd-4k-steelbook-visuel-produit_20261201195250.png",
-   "price": "34,99 €",
-   "oldPrice": null,
-   "merchant": "Amazon",
-   "preorder": true,
-   "releaseDate": null,
-   "datePrecision": null,
-   "releaseText": null,
-   "publisher": null,
-   "country": "France",
-   "kind": "Film / Série",
-   "format": "4K UHD",
-   "finish": null,
-   "category": "Bon plan",
-   "lastUpdate": null,
-   "published": "2026-12-04T11:20:00.000Z",
-   "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-04T11:20:00.000Z"
-  },
-  {
-   "id": "cbp-309795",
-   "source": "chocobonplan.com",
-   "type": "deal",
-   "title": "South Park Bigger Longer & Uncut",
-   "fullTitle": "South Park Bigger Longer & Uncut 4K Steelbook",
-   "url": "https://www.chocobonplan.com/bons-plans/blu-ray-4k-pas-cher-en-promo-qualite/animation-4k/south-park-bigger-longer-uncut-4k-steelbook",
-   "image": "https://cdn.chocobonplan.com/medias/115683/south-park-bigger-longer-uncut-4k-steelbook-visuel-produit_20260518203016.png",
-   "price": "34,99 €",
-   "oldPrice": null,
-   "merchant": "Amazon",
-   "preorder": true,
-   "releaseDate": null,
-   "datePrecision": null,
-   "releaseText": null,
-   "publisher": null,
-   "country": "France",
-   "kind": "Film / Série",
-   "format": "4K UHD",
-   "finish": null,
-   "category": "Bon plan",
-   "lastUpdate": null,
-   "published": "2026-12-04T11:20:00.000Z",
-   "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-04T11:20:00.000Z"
   },
   {
    "id": "cbp-314762",
