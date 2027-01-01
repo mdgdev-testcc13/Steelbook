@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:57:49.584Z",
+ "updatedAt": "2027-01-01T07:09:44.260Z",
  "sources": [
   "steelbookpro.fr",
   "steelbook.com",
@@ -8,9 +8,61 @@
   "dealabs.com",
   "hidefninja.com"
  ],
- "count": 1549,
+ "count": 1551,
  "errors": [],
  "releases": [
+  {
+   "id": "cbp-227863",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "Heroic Trio, Executioners Johnnie To Blu ray 4K",
+   "fullTitle": "Heroic Trio, Executioners Johnnie To Édition Limitée Steelbook Blu ray 4K",
+   "url": "https://www.chocobonplan.com/bons-plans/blu-ray-4k-pas-cher-en-promo-qualite/films-4k/heroic-trio-executioners-johnnie-to-edition-limitee-steelbook-blu-ray-4k",
+   "image": "https://cdn.chocobonplan.com/medias/60116/heroic-trio-executioners-johnnie-to-steelbook-4k-visuel-produit.png",
+   "price": "14,99 €",
+   "oldPrice": "34,99 €",
+   "merchant": "Fnac",
+   "preorder": false,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2027-01-01T12:00:00.000Z",
+   "firstSeen": "2027-01-01T07:09:26.357Z",
+   "bumpedAt": "2027-01-01T12:00:00.000Z"
+  },
+  {
+   "id": "cbp-318239",
+   "source": "chocobonplan.com",
+   "type": "deal",
+   "title": "The Crow 2026",
+   "fullTitle": "The Crow 4K Steelbook 2026",
+   "url": "https://www.chocobonplan.com/bons-plans/blu-ray-4k-pas-cher-en-promo-qualite/films-4k/the-crow-4k-steelbook-2026",
+   "image": "https://cdn.chocobonplan.com/medias/125156/the-crow-4k-steelbook-2026-visuel-produit_20260818085158.png",
+   "price": "27,53 €",
+   "oldPrice": "29,99 €",
+   "merchant": "Amazon",
+   "preorder": false,
+   "releaseDate": null,
+   "datePrecision": null,
+   "releaseText": null,
+   "publisher": null,
+   "country": "France",
+   "kind": "Film / Série",
+   "format": "4K UHD",
+   "finish": null,
+   "category": "Bon plan",
+   "lastUpdate": null,
+   "published": "2027-01-01T11:59:00.000Z",
+   "firstSeen": "2027-01-01T07:09:26.357Z",
+   "bumpedAt": "2027-01-01T11:59:00.000Z"
+  },
   {
    "id": "dlb-3496578",
    "source": "dealabs.com",
@@ -59,9 +111,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-31T12:00:00.000Z",
+   "published": "2026-12-31T11:58:00.000Z",
    "firstSeen": "2026-12-16T21:11:59.963Z",
-   "bumpedAt": "2026-12-31T12:00:00.000Z"
+   "bumpedAt": "2026-12-31T11:58:00.000Z"
   },
   {
    "id": "cbp-319285",
@@ -85,9 +137,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-31T11:59:00.000Z",
+   "published": "2026-12-31T11:57:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-31T11:59:00.000Z"
+   "bumpedAt": "2026-12-31T11:57:00.000Z"
   },
   {
    "id": "cbp-286674",
@@ -111,9 +163,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-31T11:58:00.000Z",
+   "published": "2026-12-31T11:56:00.000Z",
    "firstSeen": "2026-12-31T19:57:32.718Z",
-   "bumpedAt": "2026-12-31T11:58:00.000Z"
+   "bumpedAt": "2026-12-31T11:56:00.000Z"
   },
   {
    "id": "cbp-319313",
@@ -137,9 +189,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-31T11:57:00.000Z",
+   "published": "2026-12-31T11:55:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-31T11:57:00.000Z"
+   "bumpedAt": "2026-12-31T11:55:00.000Z"
   },
   {
    "id": "cbp-318843",
@@ -163,9 +215,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-31T11:56:00.000Z",
+   "published": "2026-12-31T11:54:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-31T11:56:00.000Z"
+   "bumpedAt": "2026-12-31T11:54:00.000Z"
   },
   {
    "id": "cbp-317332",
@@ -189,9 +241,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-31T11:55:00.000Z",
+   "published": "2026-12-31T11:53:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-31T11:55:00.000Z"
+   "bumpedAt": "2026-12-31T11:53:00.000Z"
   },
   {
    "id": "cbp-309795",
@@ -215,9 +267,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-31T11:54:00.000Z",
+   "published": "2026-12-31T11:52:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-31T11:54:00.000Z"
+   "bumpedAt": "2026-12-31T11:52:00.000Z"
   },
   {
    "id": "dlb-3496296",
@@ -289,9 +341,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-30T11:53:00.000Z",
+   "published": "2026-12-30T11:51:00.000Z",
    "firstSeen": "2026-12-16T21:11:59.963Z",
-   "bumpedAt": "2026-12-30T11:53:00.000Z"
+   "bumpedAt": "2026-12-30T11:51:00.000Z"
   },
   {
    "id": "cbp-318393",
@@ -315,9 +367,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-30T11:52:00.000Z",
+   "published": "2026-12-30T11:50:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-30T11:52:00.000Z"
+   "bumpedAt": "2026-12-30T11:50:00.000Z"
   },
   {
    "id": "dlb-3495435",
@@ -393,9 +445,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-29T11:51:00.000Z",
+   "published": "2026-12-29T11:49:00.000Z",
    "firstSeen": "2026-12-11T15:20:22.640Z",
-   "bumpedAt": "2026-12-29T11:51:00.000Z"
+   "bumpedAt": "2026-12-29T11:49:00.000Z"
   },
   {
    "id": "cbp-319745",
@@ -419,9 +471,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-29T11:50:00.000Z",
+   "published": "2026-12-29T11:48:00.000Z",
    "firstSeen": "2026-12-24T18:53:44.032Z",
-   "bumpedAt": "2026-12-29T11:50:00.000Z"
+   "bumpedAt": "2026-12-29T11:48:00.000Z"
   },
   {
    "id": "cbp-292099",
@@ -445,9 +497,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-29T11:49:00.000Z",
+   "published": "2026-12-29T11:47:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-29T11:49:00.000Z"
+   "bumpedAt": "2026-12-29T11:47:00.000Z"
   },
   {
    "id": "pro-104444",
@@ -571,9 +623,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-28T11:48:00.000Z",
+   "published": "2026-12-28T11:46:00.000Z",
    "firstSeen": "2026-12-17T06:03:21.167Z",
-   "bumpedAt": "2026-12-28T11:48:00.000Z"
+   "bumpedAt": "2026-12-28T11:46:00.000Z"
   },
   {
    "id": "cbp-296169",
@@ -597,9 +649,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-28T11:47:00.000Z",
+   "published": "2026-12-28T11:45:00.000Z",
    "firstSeen": "2026-12-19T21:27:12.343Z",
-   "bumpedAt": "2026-12-28T11:47:00.000Z"
+   "bumpedAt": "2026-12-28T11:45:00.000Z"
   },
   {
    "id": "pro-104432",
@@ -645,9 +697,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-27T11:46:00.000Z",
+   "published": "2026-12-27T11:44:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-27T11:46:00.000Z"
+   "bumpedAt": "2026-12-27T11:44:00.000Z"
   },
   {
    "id": "dlb-3493527",
@@ -775,9 +827,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-25T11:45:00.000Z",
+   "published": "2026-12-25T11:43:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-25T11:45:00.000Z"
+   "bumpedAt": "2026-12-25T11:43:00.000Z"
   },
   {
    "id": "pro-104381",
@@ -823,9 +875,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-24T11:44:00.000Z",
+   "published": "2026-12-24T11:42:00.000Z",
    "firstSeen": "2026-12-14T14:26:00.724Z",
-   "bumpedAt": "2026-12-24T11:44:00.000Z"
+   "bumpedAt": "2026-12-24T11:42:00.000Z"
   },
   {
    "id": "pro-104366",
@@ -871,9 +923,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-23T11:43:00.000Z",
+   "published": "2026-12-23T11:41:00.000Z",
    "firstSeen": "2026-12-23T23:10:50.770Z",
-   "bumpedAt": "2026-12-23T11:43:00.000Z"
+   "bumpedAt": "2026-12-23T11:41:00.000Z"
   },
   {
    "id": "cbp-300846",
@@ -897,9 +949,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-23T11:42:00.000Z",
+   "published": "2026-12-23T11:40:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-23T11:42:00.000Z"
+   "bumpedAt": "2026-12-23T11:40:00.000Z"
   },
   {
    "id": "cbp-319556",
@@ -923,9 +975,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-23T11:41:00.000Z",
+   "published": "2026-12-23T11:39:00.000Z",
    "firstSeen": "2026-12-12T09:43:37.884Z",
-   "bumpedAt": "2026-12-23T11:41:00.000Z"
+   "bumpedAt": "2026-12-23T11:39:00.000Z"
   },
   {
    "id": "cbp-319557",
@@ -949,9 +1001,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-23T11:40:00.000Z",
+   "published": "2026-12-23T11:38:00.000Z",
    "firstSeen": "2026-12-12T09:43:37.884Z",
-   "bumpedAt": "2026-12-23T11:40:00.000Z"
+   "bumpedAt": "2026-12-23T11:38:00.000Z"
   },
   {
    "id": "pro-104355",
@@ -997,9 +1049,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-22T11:39:00.000Z",
+   "published": "2026-12-22T11:37:00.000Z",
    "firstSeen": "2026-12-22T00:45:53.380Z",
-   "bumpedAt": "2026-12-22T11:39:00.000Z"
+   "bumpedAt": "2026-12-22T11:37:00.000Z"
   },
   {
    "id": "cbp-311124",
@@ -1023,9 +1075,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-22T11:38:00.000Z",
+   "published": "2026-12-22T11:36:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-22T11:38:00.000Z"
+   "bumpedAt": "2026-12-22T11:36:00.000Z"
   },
   {
    "id": "cbp-319689",
@@ -1049,9 +1101,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-22T11:37:00.000Z",
+   "published": "2026-12-22T11:35:00.000Z",
    "firstSeen": "2026-12-18T22:08:47.836Z",
-   "bumpedAt": "2026-12-22T11:37:00.000Z"
+   "bumpedAt": "2026-12-22T11:35:00.000Z"
   },
   {
    "id": "br-39493",
@@ -1121,9 +1173,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-21T11:36:00.000Z",
+   "published": "2026-12-21T11:34:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-21T11:36:00.000Z"
+   "bumpedAt": "2026-12-21T11:34:00.000Z"
   },
   {
    "id": "cbp-311121",
@@ -1147,9 +1199,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-21T11:35:00.000Z",
+   "published": "2026-12-21T11:33:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-21T11:35:00.000Z"
+   "bumpedAt": "2026-12-21T11:33:00.000Z"
   },
   {
    "id": "cbp-309898",
@@ -1173,9 +1225,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-21T11:34:00.000Z",
+   "published": "2026-12-21T11:32:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-21T11:34:00.000Z"
+   "bumpedAt": "2026-12-21T11:32:00.000Z"
   },
   {
    "id": "pro-104302",
@@ -1221,9 +1273,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-19T11:33:00.000Z",
+   "published": "2026-12-19T11:31:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-19T11:33:00.000Z"
+   "bumpedAt": "2026-12-19T11:31:00.000Z"
   },
   {
    "id": "cbp-318394",
@@ -1247,9 +1299,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-19T11:32:00.000Z",
+   "published": "2026-12-19T11:30:00.000Z",
    "firstSeen": "2026-12-19T05:24:58.434Z",
-   "bumpedAt": "2026-12-19T11:32:00.000Z"
+   "bumpedAt": "2026-12-19T11:30:00.000Z"
   },
   {
    "id": "pro-104289",
@@ -1295,9 +1347,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-18T11:31:00.000Z",
+   "published": "2026-12-18T11:29:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-18T11:31:00.000Z"
+   "bumpedAt": "2026-12-18T11:29:00.000Z"
   },
   {
    "id": "cbp-319615",
@@ -1321,9 +1373,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-18T11:30:00.000Z",
+   "published": "2026-12-18T11:28:00.000Z",
    "firstSeen": "2026-12-16T21:11:59.963Z",
-   "bumpedAt": "2026-12-18T11:30:00.000Z"
+   "bumpedAt": "2026-12-18T11:28:00.000Z"
   },
   {
    "id": "dlb-3487947",
@@ -1399,9 +1451,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-16T11:29:00.000Z",
+   "published": "2026-12-16T11:27:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-16T11:29:00.000Z"
+   "bumpedAt": "2026-12-16T11:27:00.000Z"
   },
   {
    "id": "cbp-318171",
@@ -1425,9 +1477,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-16T11:28:00.000Z",
+   "published": "2026-12-16T11:26:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-16T11:28:00.000Z"
+   "bumpedAt": "2026-12-16T11:26:00.000Z"
   },
   {
    "id": "cbp-319387",
@@ -1451,9 +1503,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-16T11:27:00.000Z",
+   "published": "2026-12-16T11:25:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-16T11:27:00.000Z"
+   "bumpedAt": "2026-12-16T11:25:00.000Z"
   },
   {
    "id": "br-39468",
@@ -1523,9 +1575,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-15T11:26:00.000Z",
+   "published": "2026-12-15T11:24:00.000Z",
    "firstSeen": "2026-12-12T09:43:37.884Z",
-   "bumpedAt": "2026-12-15T11:26:00.000Z"
+   "bumpedAt": "2026-12-15T11:24:00.000Z"
   },
   {
    "id": "cbp-319555",
@@ -1549,9 +1601,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-15T11:25:00.000Z",
+   "published": "2026-12-15T11:23:00.000Z",
    "firstSeen": "2026-12-12T09:43:37.884Z",
-   "bumpedAt": "2026-12-15T11:25:00.000Z"
+   "bumpedAt": "2026-12-15T11:23:00.000Z"
   },
   {
    "id": "cbp-318792",
@@ -1575,9 +1627,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-15T11:24:00.000Z",
+   "published": "2026-12-15T11:22:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-15T11:24:00.000Z"
+   "bumpedAt": "2026-12-15T11:22:00.000Z"
   },
   {
    "id": "br-39466",
@@ -1649,9 +1701,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-14T11:23:00.000Z",
+   "published": "2026-12-14T11:21:00.000Z",
    "firstSeen": "2026-12-11T08:21:59.369Z",
-   "bumpedAt": "2026-12-14T11:23:00.000Z"
+   "bumpedAt": "2026-12-14T11:21:00.000Z"
   },
   {
    "id": "pro-104206",
@@ -1723,9 +1775,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-13T11:22:00.000Z",
+   "published": "2026-12-13T11:20:00.000Z",
    "firstSeen": "2026-12-13T21:53:13.346Z",
-   "bumpedAt": "2026-12-13T11:22:00.000Z"
+   "bumpedAt": "2026-12-13T11:20:00.000Z"
   },
   {
    "id": "cbp-319570",
@@ -1749,9 +1801,9 @@
    "finish": null,
    "category": "Bon plan",
    "lastUpdate": null,
-   "published": "2026-12-13T11:21:00.000Z",
+   "published": "2026-12-13T11:19:00.000Z",
    "firstSeen": "2026-12-13T21:53:13.346Z",
-   "bumpedAt": "2026-12-13T11:21:00.000Z"
+   "bumpedAt": "2026-12-13T11:19:00.000Z"
   },
   {
    "id": "pro-104189",
